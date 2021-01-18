@@ -1,4 +1,3 @@
- [[Home|https://github.com/VCityTeam/DatAgora_Geonum_20/wiki]]
 
  I. [Dans quelles démarches s’inscrit le projet DatAgora ?](#I)
 
@@ -50,8 +49,5 @@ IV. [Résultats](#IV)
    
 V. [Visualisation des données](#V)
 
- [[Topic meetings|Meetings]]
-
- [[Project description|Description]]
 
  [[Contacts|contact]]
