@@ -1,1 +1,0 @@
-<alt="IIA3" src="Parties/IIA3/md">
