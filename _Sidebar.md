@@ -1,4 +1,4 @@
- [[Home|https://github.com/VCityTeam/DatAgora_Geonum_20/Table des matières]]
+ [[Home|https://github.com/VCityTeam/DatAgora_Geonum_20/wiki]]
 
  [[Topic meetings|Meetings]]
 
