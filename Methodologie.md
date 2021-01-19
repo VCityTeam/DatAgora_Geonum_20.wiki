@@ -21,7 +21,7 @@ __Géotraitement : insertion de la couche__
 ## La voirie 
 Pour la voirie, l’accès à une donnée précise spatiale des voies est difficile, voire impossible. Bien que nous disposons des largeurs de voie, il n’est pas possible de définir au sol avec précision leurs limites ainsi que leur affectation lors du traitement vectoriel.
 
-#### Les trottoirs & cheminements piétons (places, esplanades…)
+  * Les trottoirs & cheminements piétons (places, esplanades…)
 En fonction de la fréquentation d’un trottoir, d’une place, ces espaces peuvent caractériser un potentiel de plantation d’arbres. Impossible d’ajouter un arbre sur les trottoirs inférieur à 2m de large (hypothèse que l’on donne). Donc ne pas prendre en compte les trottoirs inférieurs de moins de 2m pour planter des arbres. 
 Données dispos : couche bâti, trottoirs
 
