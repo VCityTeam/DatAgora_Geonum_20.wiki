@@ -10,8 +10,8 @@ Le territoire urbain se caractérise par 4 types d’espaces :
 Le bâti est une composante importante de l’espace urbain, nous avons choisi de ne pas l’exploiter au cours de ce projet pour éventuellement planter des arbres sur les toits et les façades. Toutefois, comme l’espace urbain se fait de plus en plus riche, selon nous c’est une perspective intéressante à étudier dans le futur afin d’implanter plus de verdure dans nos villes. 
 Pour constituer notre masque final, nous allons donc choisir de l’extraire des possibilités de plantation. 
 Données dispos : Couche bâti de la BD Topo 69 datant de 2019. 
-**Géotraitement : insertion de la couche **
-*Problèmes : À réception, problème de géométrie de la couche. Travail de correction effectué.*
+** Géotraitement : insertion de la couche **
+* Problèmes : À réception, problème de géométrie de la couche. Travail de correction effectué.*
 
 
 ## La voirie 
