@@ -96,7 +96,7 @@ ___
 
 
 # Les espaces verts 
-___
+
 
 ## Les arbres
 En se basant sur la charte de l’arbre, on prend en considération la canopée pour planter un nouvel arbre : on ne plante pas d’arbre sous la canopée.
@@ -117,18 +117,18 @@ Cas précis : il est possible d’identifier la strate herbacée
 Données dispos : Couche EVA
 
 __Géotraitement : Intégration des strates dans les possibilités de plantation__
-___
+
 
 
 # Les Terrains non aménagés (terrains vagues)
-___
+
 
 ## Zones à identifier avec géotraitement
 Ces zones sont adéquates pour pouvoir planter des arbres. Utilisation de la banque de données Urban Atlas 2011. Il s’agit d’une BD en Open Data réalisée par télédétection répertoriant l’occupation des sols des grandes villes européennes. 
 Données dispos : Urban Atlas 2011, données où la variable ITEM est “Land without current use”
 
 __Géotraitement : intégration de base aux espaces végétalisables__
-___
+
 
 
 
