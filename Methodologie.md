@@ -1,4 +1,4 @@
-######Mise en place d’une méthodologie
+###### Mise en place d’une méthodologie
 
 
 Comme défini auparavant, nous avons caractérisé l’espace pour connaître de quoi il se constitue. Pour réaliser la méthodologie de notre projet nous avons choisi la démarche de l’établir en fonction des types d'espaces : le bâti ; la voirie ; les espaces verts ; les terrains non aménagés
@@ -20,8 +20,8 @@ __Géotraitement : insertion de la couche__
 
 # La voirie 
 Pour la voirie, l’accès à une donnée précise spatiale des voies est difficile, voire impossible. Bien que nous disposons des largeurs de voie, il n’est pas possible de définir au sol avec précision leurs limites ainsi que leur affectation lors du traitement vectoriel.
-
 ___
+
 ## Les trottoirs & cheminements piétons (places, esplanades…)
 En fonction de la fréquentation d’un trottoir, d’une place, ces espaces peuvent caractériser un potentiel de plantation d’arbres. Impossible d’ajouter un arbre sur les trottoirs inférieur à 2m de large (hypothèse que l’on donne). Donc ne pas prendre en compte les trottoirs inférieurs de moins de 2m pour planter des arbres. 
 Données dispos : couche bâti, trottoirs
@@ -39,7 +39,7 @@ Données dispos : ?
 __Géotraitement (raster) : à partir de l’attribut sens de circulation, calculer un rapport avec la largeur de la voie__
 
 *Problèmes : il faudrait une couche voirie précise si on souhaite avoir un résultat vecteur*
-	
+___
 
 ## Les voies de circulation vélo
 On ne plante pas d’arbre à cet endroit 
@@ -48,7 +48,7 @@ Données dispos : BD Topo
 __Géotraitement :  Inclure les voies aux espaces de plantation impossible__
 
 *Problèmes : Données de très mauvaise qualité, difficilement exploitables*
-
+___
 
 ## Les voies ferrées & terrains sncf
 On ne plante pas d’arbre à cet endroit.
@@ -56,14 +56,14 @@ Utilisation de la banque de données Urban Atlas 2011. Il s’agit d’une BD en
 Données dispos : Urban Atlas 2011, données où la variable ITEM est “Railways and associated lands”
 
 __Géotraitement : Inclure les voies aux espaces de plantation impossible__
-
+___
 
 ## Les voies de tramway
 On ne plante pas d’arbre à cette endroit
 Données dispos : Sytral
 
 __Géotraitement : Inclure les voies aux espaces de plantation impossible__
-
+___
 
 ## Le stationnement en surface
 L’intégralité des stationnement en surface représente un potentiel de plantation d’arbres. La réduction des capacité de stationnement est une piste intéressante pour verdir l’espace public.
@@ -71,7 +71,7 @@ Demander les données au Grand Lyon. Sinon demander s’il est possible sur les 
 Données dispos : ?
 
 *Problèmes : données manquantes*
-
+___
 
 ## Le mobilier urbain
 Données ponctuelles du Data Grand Lyon (représente principalement les abris et les panneaux publicitaires).
@@ -83,7 +83,7 @@ Les accès aux parkings (Données Data Grand Lyon, peu fiable secteur Part Dieu)
 Données dispos : mobilier urbain >2m2 ; escalier d’accès au sous-sol (métro ; parking)
 
 __Géotraitement : Inclure le mobilier aux espaces de plantation impossible__
-
+___
 
 ## Les arbres d’alignement 
 On ne plante pas d’arbre à cet endroit.
@@ -91,18 +91,19 @@ On prend en considération la canopée de la voirie pour planter un arbre : on n
 Données dispos : canopé avec les données EVA 2015 (espaces végétaux artificialisés)
 
 __Géotraitement : Faire un tampon de 3m autour de la canopé et inclure aux espaces de plantation impossible__
-
+___
 
 
 
 # Les espaces verts 
+___
 
 ## Les arbres
 En se basant sur la charte de l’arbre, on prend en considération la canopée pour planter un nouvel arbre : on ne plante pas d’arbre sous la canopée.
 Données dispos : canopé avec les données EVA 2015 (espaces végétaux artificialisés)
 
 __Géotraitement : Faire un tampon de 3m autour de la canopé et inclure aux espaces de plantation impossible__
-
+___
 
 ## Les prairies et espaces dégagés 
 Différentes types de strates sur la couche EVA2015 3STR : 
@@ -116,17 +117,18 @@ Cas précis : il est possible d’identifier la strate herbacée
 Données dispos : Couche EVA
 
 __Géotraitement : Intégration des strates dans les possibilités de plantation__
-
+___
 
 
 # Les Terrains non aménagés (terrains vagues)
+___
 
 ## Zones à identifier avec géotraitement
 Ces zones sont adéquates pour pouvoir planter des arbres. Utilisation de la banque de données Urban Atlas 2011. Il s’agit d’une BD en Open Data réalisée par télédétection répertoriant l’occupation des sols des grandes villes européennes. 
 Données dispos : Urban Atlas 2011, données où la variable ITEM est “Land without current use”
 
 __Géotraitement : intégration de base aux espaces végétalisables__
-
+___
 
 
 
