@@ -21,6 +21,7 @@ __Géotraitement : insertion de la couche__
 ## La voirie 
 Pour la voirie, l’accès à une donnée précise spatiale des voies est difficile, voire impossible. Bien que nous disposons des largeurs de voie, il n’est pas possible de définir au sol avec précision leurs limites ainsi que leur affectation lors du traitement vectoriel.
 
+___
 ### Les trottoirs & cheminements piétons (places, esplanades…)
 En fonction de la fréquentation d’un trottoir, d’une place, ces espaces peuvent caractériser un potentiel de plantation d’arbres. Impossible d’ajouter un arbre sur les trottoirs inférieur à 2m de large (hypothèse que l’on donne). Donc ne pas prendre en compte les trottoirs inférieurs de moins de 2m pour planter des arbres. 
 Données dispos : couche bâti, trottoirs
@@ -28,7 +29,7 @@ Données dispos : couche bâti, trottoirs
 __Géotraitement : créer des polygones entre les lignes de trottoir et le bâti__
 
 *Problèmes : les stationnements sont parfois inclus et parfois exclus, toutes les bordures de trottoir ne sont pas représentées* 
-
+____
 
 ### Les voies de circulation auto
 (Ok pour calculer le potentiel de plantation raster, pas pour potentiel vecteur) 
