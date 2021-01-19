@@ -47,7 +47,7 @@ Géotraitement : Inclure les voies aux espaces de plantation impossible
 Problèmes : /
 
 
-### Les voies de tramway : 
+### Les voies de tramway
 On ne plante pas d’arbre à cette endroit
 Données dispos : Sytral
 Géotraitement : Inclure les voies aux espaces de plantation impossible
@@ -104,7 +104,8 @@ Problèmes : /
 
 ## Les Terrains non aménagés (terrains vagues)
 
-### Zones  à identifier avec géotraitement : car ces zones sont adéquates pour pouvoir planter des arbres. Utilisation de la banque de données Urban Atlas 2011. Il s’agit d’une BD en Open Data réalisée par télédétection répertoriant l’occupation des sols des grandes villes européennes. 
+### Zones à identifier avec géotraitement
+Ces zones sont adéquates pour pouvoir planter des arbres. Utilisation de la banque de données Urban Atlas 2011. Il s’agit d’une BD en Open Data réalisée par télédétection répertoriant l’occupation des sols des grandes villes européennes. 
 Données dispos : Urban Atlas 2011, données où la variable ITEM est “Land without current use”
 Géotraitement : intégration de base aux espaces végétalisables
 Problèmes : /
