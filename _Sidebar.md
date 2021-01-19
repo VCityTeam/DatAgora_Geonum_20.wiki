@@ -1,53 +1,53 @@
 
- I. [Dans quelles démarches s’inscrit le projet DatAgora ?](#I)
+ I. [Dans quelles démarches s’inscrit le projet DatAgora ?](Demarche_projet)
 
-   1. [Les partenaires du projet](#IA)
+   1. [Les partenaires du projet](Partenaire_projet)
    
-       1. [L'Université Lyon 2](#IA1)
-       1. [La Métropole de Lyon](#IA2)
-       1. [Charte de l’arbre](IA3)
-       1. [Erasme Urban Lab](#IA4)
+       1. [L'Université Lyon 2](Lyon2)
+       1. [La Métropole de Lyon](Metropole)
+       1. [Charte de l’arbre](Charte_arbre)
+       1. [Erasme Urban Lab](Erasme)
        
-   2. [Les objectifs du projet](#IB)
+   2. [Les objectifs du projet](Objectif_projet)
    
-       1. [Description du projet](#IB1)
+       1. [Description du projet](Description_projet)
        
-   3. [Caractérisation du projet](#IC)
+   3. [Caractérisation du projet](Caracterisation_projet)
    
-       1. [Comment faire de la prospection ?](#IC1)
-       1. [Mise en place d’une problématique](#IC2)
-       1. [Pistes de réflexion](#IC3)
+       1. [Comment faire de la prospection ?](Prospection)
+       1. [Mise en place d’une problématique](Problématique)
+       1. [Pistes de réflexion](Réflexion)
        
        
        
-II. [Constitution et caractérisation de notre base de données](#II)
+II. [Constitution et caractérisation de notre base de données](Base_donnee)
 
-   1. [Récupération des données](#IIA)
+   1. [Récupération des données](Recuperation_donnee)
    
-       1. [Les données disponibles en Open Source](#IIA1)
-       1. [Les données “privées”](#IIA2)
-       1. [Tableau des données](...Parties/"IIA3.md")
+       1. [Les données disponibles en Open Source](donnee_opensource)
+       1. [Les données “privées”](donnee_prive)
+       1. [Tableau des données](tableau_donnee)
        
-   2. [Mise en place d’une méthodologie](#IIB)
+   2. [Mise en place d’une méthodologie](Methodologie)
    
    
-III. [Constitution et caractérisation de notre base de données](#III)
+III. [Mise en place de l’outil SIG](SIG)
 
-   1. [Ajout des couches et pré-traitement](#IIIA)
+   1. [Ajout des couches et pré-traitement](Pre_traitement_donnee)
    
-   1. [Application de la méthodologie et géo-traitements](#IIIB)
+   1. [Application de la méthodologie et géo-traitements](Geotraitements)
    
-   1. [Couche finale](#IIIC)
+   1. [Couche finale](Couche_finale)
    
    
-IV. [Résultats](#IV) 
+IV. [Résultats](Resultats) 
 
-   1. [Interprétation](#IVA)
+   1. [Interprétation](Interpretation_resultats)
    
-   1. [Ouverture](#IVB)
+   1. [Ouverture](Ouverture)
    
    
-V. [Visualisation des données](#V)
+V. [Visualisation des données](Visualisation_donnee)
 
 
  [[Contacts|contact]]
