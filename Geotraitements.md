@@ -1,3 +1,9 @@
-## 1.Localiser la zone d'étude
+## 1. Localiser la zone d'étude
 
 [[https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/localisation.png|alt=localisation]]
+
+## 2. Ajouter des couches et les découper selon notre zone d’étude
+
+### Le bâti
+
+[[https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/bati.png|alt=bati]]
