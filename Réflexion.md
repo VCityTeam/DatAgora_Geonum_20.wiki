@@ -1,1 +1,1 @@
-[[Image/Reflexion.jpg|Reflexion]]
+[[Image/Reflexion.JPG|Reflexion]]
