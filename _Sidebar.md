@@ -14,7 +14,7 @@
        
    3. [Caractérisation du projet](Caracterisation_projet)
    
-       1. [Comment faire de la prospection ?](Prospection)
+       1. [Comment prospecter ?](Prospection)
        1. [Mise en place d’une problématique](Problématique)
        1. [Pistes de réflexion](Réflexion)
        
