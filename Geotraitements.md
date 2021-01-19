@@ -26,3 +26,10 @@ ___
 
 ___
 
+## Routes
+
+[[https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/voirie.png|alt=voirie]]
+
+### Affecter une largeur aux routes
+
+[[https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/largeur_route.png|alt=largeur_route]]
