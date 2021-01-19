@@ -11,7 +11,7 @@ Le bâti est une composante importante de l’espace urbain, nous avons choisi d
 Pour constituer notre masque final, nous allons donc choisir de l’extraire des possibilités de plantation. 
 Données dispos : Couche bâti de la BD Topo 69 datant de 2019.
 
-__Géotraitement : insertion de la couche
+__Géotraitement : insertion de la couche__
 
 *Problèmes : À réception, problème de géométrie de la couche. Travail de correction effectué*
 
