@@ -1,3 +1,3 @@
 
 
-<img width="600" alt="Reflexion" src="Image/Reflexion.jpg">
+<img width="50" alt="Reflexion" src="Image/Reflexion.jpg">
