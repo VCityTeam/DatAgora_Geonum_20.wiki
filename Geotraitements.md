@@ -13,3 +13,7 @@
 ### EVA : Espaces Végétaux Artificialisés
 
 [[https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/EVA.png|alt=EVA]]
+
+#### EVA : Exclusion des strates herbacées
+
+[[https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/Exclusion_strate_herbacee.png|alt=Exclusion_strate_herbacee]]
