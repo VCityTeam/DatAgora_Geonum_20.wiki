@@ -11,7 +11,7 @@
    2. [Les objectifs du projet](Objectif_projet)
    
        1. [Description du projet](Description_projet)
-       2. [La Gestion de projet](Gestion_projet)
+       2. [Gestion du projet](Gestion_projet)
        
    3. [Caractérisation du projet](Caracterisation_projet)
    
