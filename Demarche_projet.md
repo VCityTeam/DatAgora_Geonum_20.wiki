@@ -30,14 +30,7 @@ Gilles Gesquières, référant du projet DatAgora à l'Université Lyon 2, est n
 
 __Médiation, numérique et espace public dans le cadre du projet DatAgora__
 
-Contact :  
-Corentin Gautier <corentin.gautier1@univ-lyon2.fr> 
-Gilles Gesquiere <Gilles.Gesquiere@univ-lyon2.fr>
 
-Organisme : 
-Université de Lyon et Erasme Urban Lab de la métropole de Lyon.
-
-Question : 
 L'objectif de Datagora est de donner la possibilité de mobiliser les données et de proposer différentes modalités de visualisation. Il s'agit également d'observer et de mettre en œuvre de nouvelles méthodes de médiation des données, ou d'observer cette médiation. Il est alors nécessaire de concevoir de nouveaux outils pour aider dans ces processus de médiation.
 
 Une maquette augmentée est le premier dispositif développé dans le cadre de DatAgora. Deux thématiques ont été identifiées pour être traitées sur la fin d’année 2020 : la végétalisation et la mobilité. La végétalisation a déjà abouti à la formulation d’une problématique : “où peut-on planter des arbres dans la métropole ?”. Pour répondre à cette question, il faut croiser des données sur les réseaux souterrains (eau, égouts, énergies, communication…) sur la qualité des sols, sur la météorologie (ensoleillement, vent…). Ces données seront ensuite représentées sur la maquette augmentée, maquette d’un quartier - en l'occurrence la Part-Dieu - réalisée en légos par souci de réplicabilité et de souplesse, sur laquelle sont projetées des couches de données, à l’aide d’un projecteur placé au-dessus de celle-ci . Une TV, placée à côté de la maquette peut aussi permettre de donner à voir d’autres représentations de ces données.
