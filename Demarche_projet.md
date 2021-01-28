@@ -22,7 +22,7 @@ Cours 16 h. Travail personnel : 1j/semaine
 
 Le commanditaire rédige un texte présentant son problème ou sa question aux étudiants puis interagit avec eux en fonction de leur demande (compter 3 réunions en présentiel ou à distance). Il participe à la soutenance et à l'évaluation du rapport.
 
-Gilles Gesquières, référant du projet DatAgora à l'Université Lyon 2, est notre commanditaire sur ce projet de groupe.
+Gilles Gesquières, référant du projet DatAgora à l'Université de Lyon, est notre commanditaire sur ce projet de groupe.
 
 
 
