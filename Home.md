@@ -1,1 +1,1 @@
-BIENVENUE DANS LE WIKI DU PROJET DATAGORA DES ETUDIANTS GEONUM !
+### Bienvenue dans le Wiki du projet DatAgora des étudiants du Master Géonum !
