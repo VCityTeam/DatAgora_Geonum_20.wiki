@@ -46,7 +46,7 @@ En mettant en commun les besoins et l'ingénierie associés, la Datagora se posi
 
 
 
-Contacts
+##### Contacts
 
  * Etudiants
    * Tom Moneghetti tom.moneghetti@etu.univ-st-etienne.fr
