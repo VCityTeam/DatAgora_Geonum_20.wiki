@@ -6,19 +6,19 @@ Cette collaboration s'inscrit dans le cadre d'un cours de M1 en Gestion de Proje
 
 Un groupe de 3, 4 ou 5 étudiants doivent répondre à la commande d'un organisme (une entreprise, une collectivité, un groupe de recherche ...)  portant sur une étude ou une réalisation géomatique. Ils s'organisent pour y répondre avec l'appui d'une formatrice professionnelle qui réunit les groupes mensuellement, vérifie leur avancement, les encadre et les conseille pour cette première expérience de travail opérationnel en groupe. Les étudiants ont en parallèle une formation à la gestion de projet par un consultant professionnel.
 
-* Durée
+#### Durée
 
 De début octobre à fin février 
 
-* Mise en oeuvre 
+#### Mise en oeuvre 
 
 Les étudiants travaillent en autonomie et construisent leur projet en interaction avec le commanditaire. Ils précisent la demande, proposent des pistes de solution puis  développent celle validée par le commanditaire. Le projet peut porter sur une étude d'opportunité ou de faisabilité, l'élaboration d'une maquette, etc. Ils rédigent un rapport qu'ils soutiennent fin février devant l'ensemble des groupes.  
 
-* Nombre d'heures étudiants 
+#### Nombre d'heures étudiants 
 
 Cours 16 h. Travail personnel : 1j/semaine
 
-* Implication du commanditaire
+#### Implication du commanditaire
 
 Le commanditaire rédige un texte présentant son problème ou sa question aux étudiants puis interagit avec eux en fonction de leur demande (compter 3 réunions en présentiel ou à distance). Il participe à la soutenance et à l'évaluation du rapport.
 
