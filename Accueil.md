@@ -1,5 +1,10 @@
 ### Bienvenue dans le Wiki du projet DatAgora des étudiants du Master Géonum !
 
+
+
+
+
+
 Ce Wiki est le fruit d'une collaboration entre d'une part, 4 étudiants du Master Géographies Numériques, et d'autre part, les membres du projet DatAgora.
 
 Cette collaboration s'inscrit dans le cadre d'un cours de M1 en Gestion de Projet, encadré par Anne Laverty. 
@@ -10,6 +15,24 @@ Le résultat de cette collaboration sera apprécié par Anne Laverty, Gilles Ges
 
 
 
+
+
+
+#### Le projet DatAgora en quelques lignes
+
+
+
+
+
+DatAgora est un projet co-piloté par l'Université Lyon 2 et la Métropole de Lyon visant à équiper le territoire métropolitain et ses acteurs d’un lieu immersif et interconnecté de valorisation de la donnée autour de 3 axes :
+
+- la médiation et la diffusion du savoir autour de la donnée
+- la R&D continue et le croisement de données
+- l’analyse et l’aide à la décision
+
+Les sujets adressés par la DatAgora portent sur des thématiques d'intérêt général afin de mutualiser l'action territoriale entre acteurs publics, entreprises et chercheurs.
+
+En mettant en commun les besoins et l'ingénierie associés, la Datagora se positionne en laboratoire incarné des usages et services de la donnée publique et expérimente les cadres de mutualisation et d'ouverture permettant le développement de projets transversaux et de création de communs techniques et méthodologiques.
 
 
 
