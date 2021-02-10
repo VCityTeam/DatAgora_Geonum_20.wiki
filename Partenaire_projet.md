@@ -8,7 +8,7 @@ L'Université de Lyon a reçu la labellisation IDEX en 2017. Cette distinction l
 
 Un des projets phares qui découle de ce dispositif, est celui du Labex IMU, dont Gilles Gesquières est Directeur adjoint. Le projet du Labex IMU - Intelligences des Mondes Urbains, se positionne dans la recherche autour des enjeux contemporains de l’urbain.  Il s'intéresse aux projets et actions financés qui touchent aux questions d’environnements, de mobilités, comme d’usages et de pratiques des lieux, capables de produire des résultats dont la pertinence fait sens scientifiquement et politiquement.
 
-[[https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/labex_imu.jpg] =250x250]
+[[https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/labex_imu.jpg] width="200" height="400"]
 
 
 
