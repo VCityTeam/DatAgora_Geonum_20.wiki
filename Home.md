@@ -43,7 +43,7 @@ En mettant en commun les besoins et l'ingénierie associés, la Datagora se posi
 
 
 
-Sur le projet DatAgora, nous contribuons à la thématique [Médiation des données et espace public](https://github.com/VCityTeam/DatAgora/wiki/Game-mediation-and-public-space) qui s'articule autour du projet  [MAM](https://imu.universite-lyon.fr/workshop-usages-participatifs-et-maquette-augmentee/) (Médiation et Maquette Augmentée).
+Sur le projet DatAgora, nous contribuons à la thématique [Jeu, Médiation et espace public](https://github.com/VCityTeam/DatAgora/wiki/Game-mediation-and-public-space) qui s'articule autour du projet  [MAM](https://imu.universite-lyon.fr/animation-scientifique/animation-scientifique/projet-mam-maquette-augmentee-pour-la-mediation/) (Médiation et Maquette Augmentée).
 
 
 
