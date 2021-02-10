@@ -2,18 +2,15 @@
  I. [Dans quelles démarches s’inscrit le projet DatAgora ?](Demarche_projet)
 
    1. [Les partenaires du projet](Partenaire_projet)
-   
-       1. [L'Université Lyon 2](Lyon2)
-       1. [La Métropole de Lyon](Metropole)
-       1. [Charte de l’arbre](Charte_arbre)
-       1. [Erasme Urban Lab](Erasme)
+
+   2. [Les initiatives de départ du projet](Initiatives_projet)
        
-   2. [Les objectifs du projet](Objectif_projet)
+   3. [Les objectifs du projet](Objectif_projet)
    
        1. [Description du projet](Description_projet)
        2. [Gestion du projet](Gestion_projet)
        
-   3. [Caractérisation du projet](Caracterisation_projet)
+   4. [Caractérisation du projet](Caracterisation_projet)
    
        1. [Comment prospecter ?](Prospection)
        1. [Mise en place d’une problématique](Problématique)
