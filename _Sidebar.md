@@ -1,5 +1,5 @@
 
- I. [Dans quelles démarches s’inscrit le projet DatAgora ?](Demarche_projet)
+ I. [Dans quelles démarches s’inscrit notre collaboration avec projet DatAgora ?](Demarche_projet)
 
    1. [Les partenaires du projet](Partenaire_projet)
 
