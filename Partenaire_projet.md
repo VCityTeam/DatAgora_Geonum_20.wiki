@@ -13,5 +13,16 @@ Un des projets phares qui découle de ce dispositif, est celui du Labex IMU, don
 
 
 ### La Métropole de Lyon
+
+Le projet DatAgora intervient comme une aide à la décision pour la Métropole du Grand Lyon. Celle-ci avait déjà réalisé, en 2018, une enquête internationale afin de mieux connaitre et comprendre les stratégies des grandes métropoles mondiales également engagées dans le développement de leur « forêt urbaine ».
+
+Cette analyse réalisée auprès d’une trentaine de grandes villes montre l’existence d’une véritable convergence d’idée autour de la nécessité de développer davantage la place de l’arbre en ville. Elle permet également de découvrir un foisonnement d’initiatives et d’actions qui peuvent inspirer les actions et politiques publiques portées par la Métropole de Lyon, notamment sa Charte de l’arbre et son Plan Canopée.
+
+L’étude est présentée dans deux versions : une version de synthèse qui permet de retenir rapidement les points marquants, et la version complète de l’étude qui permet d’approfondir cette découverte.
+
+Version de synthèse de l’étude:  [Synthese_canopee.pdf](https://blogs.grandlyon.com/developpementdurable/wp-content/blogs.dir/11/files/dlm_uploads/2019/06/etude_canopee_synthese1.pdf)
+
+Version complète de l’étude : [Etude_complète_canopee.pdf](https://blogs.grandlyon.com/developpementdurable/wp-content/blogs.dir/11/files/dlm_uploads/2019/06/etude_canopee.pdf)
+
 ### Erasme Urban Lab
 
