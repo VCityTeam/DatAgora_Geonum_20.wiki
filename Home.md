@@ -37,10 +37,10 @@ En mettant en commun les besoins et l'ingénierie associés, la Datagora se posi
 
 
 
+#### Notre contribution 
 
 
-
-
+Sur le projet DatAgora, nous contribuons à la thématique "Médiation des données et espace public" qui s'articule autour du projet MAM [MAM](https://imu.universite-lyon.fr/workshop-usages-participatifs-et-maquette-augmentee/)
 
 
 
