@@ -34,3 +34,13 @@ Cela fait déjà quelques temps que le discours vert infuse à Lyon, qui est l'u
 
 ### Erasme Urban Lab
 
+
+C'est le laboratoire d'innovation ouverte de la Métropole.
+
+Depuis 2015, ce service public d’innovation, unique en France, contribue par ses méthodologies et son action à la politique d’innovation publique et numérique de la Métropole de Lyon.
+
+Sa mission est de répondre aux enjeux sociétaux et aux nouveaux défis posés à nos politiques publiques, en proposant des solutions rapides, concrètes et testables.
+
+Le pari d’ERASME est de “faire avec”, avec frugalité, d’utiliser l’innovation ouverte et le design participatif, pour construire la métropole inclusive, apprenante et durable de demain.
+
+
