@@ -11,6 +11,8 @@ Un des projets phares qui découle de ce dispositif, est celui du Labex IMU, don
 [[https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/labex_imu.jpg]]
 
 
+
+
 ***
 
 
