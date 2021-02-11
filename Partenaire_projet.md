@@ -1,8 +1,10 @@
 Afin de mener à bien ce projet, nous sommes encadrés par plusieurs partenaires :
 
-<img align="right" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/logos_lyon.JPG">
+
 
 ### L'Université Lyon 2
+
+<img align="right" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/logos_lyon.JPG">
 
 C'est Gilles Gesquière, chercheur et professeur à l'Université Lyon 2 (laboratoire LIRIS), qui est le commanditaire de cette collaboration.
 
@@ -33,6 +35,7 @@ Cela fait déjà quelques temps que le discours vert infuse à Lyon, qui est l'u
 
 ***
 
+<img align="right" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/erasme_urbanlab.JPG">
 
 ### Erasme Urban Lab
 
