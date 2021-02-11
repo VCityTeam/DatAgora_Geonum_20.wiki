@@ -1,7 +1,6 @@
 Afin de mener à bien ce projet, nous sommes encadrés par plusieurs partenaires :
 
-<p style="text-align:center;">
-<img align="right" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/labex_imu_reduit.jpg">
+<img align="right" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/logos_lyon.JPG">
 
 ### L'Université Lyon 2
 
