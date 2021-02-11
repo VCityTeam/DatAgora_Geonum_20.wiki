@@ -4,6 +4,7 @@ Afin de mener à bien ce projet, nous sommes encadrés par plusieurs partenaires
 
 ### L'Université Lyon 2
 
+
 <img align="right" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/logos_lyon.JPG">
 
 C'est Gilles Gesquière, chercheur et professeur à l'Université Lyon 2 (laboratoire LIRIS), qui est le commanditaire de cette collaboration.
@@ -20,7 +21,7 @@ Un des projets phares qui découle de ce dispositif, est celui du Labex IMU, don
 
 ### La Métropole de Lyon
 
-<img align="right" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/metropole_logo.jpeg">
+<img align="left" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/metropole_logo.jpg">
 
 Le projet DatAgora intervient comme une aide à la décision pour la Métropole du Grand Lyon. Celle-ci avait déjà réalisé, en 2018, une enquête internationale afin de mieux connaitre et comprendre les stratégies des grandes métropoles mondiales également engagées dans le développement de leur « forêt urbaine ».
 
