@@ -3,6 +3,9 @@
 Le 3ème arrondissement de Lyon est allongé d’ouest en est, allant du Rhône vers la commune de Bron. Il est atypique car il présente des morphologies urbaines très variées, notamment en matière de type de constructions.
 
 
+***
+
+
 <img align="left" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/partdieu2.png">
 
 
