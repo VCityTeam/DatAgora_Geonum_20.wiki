@@ -6,4 +6,4 @@ Sur ce projet, nous avons dégagé 4 problématiques :
 
 * Problématique réflexive : **Dans quelle mesure est-il possible d’utiliser des données urbaines à des fins de prospection ?**
 
-* Problématique technique : **Comment représenter spatialement une zone d’études à multiples enjeux ?** 
+* Problématique technique : **Comment prendre en compte toutes les dimensions de la donnée pour l'exploiter au mieux dans un SIG ?** 
