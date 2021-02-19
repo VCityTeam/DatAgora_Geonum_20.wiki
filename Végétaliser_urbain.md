@@ -45,6 +45,10 @@ La végétalisation contribue à une biodiversité en ville et même à la naiss
 
 La végétalisation constitue une stratégie bioclimatique idéale d’atténuation des fortes luminosités, d’isolation et d’absorption acoustique. 
 
-La végétalisation porte de nombreux avantages: réduction des îlots de chaleur, amélioration de la qualité de l’air. En général, végétaliser revient à apporter à ces habitants une meilleure qualité de vie. Aujourd’hui où la concurrence entre les villes se fait de plus en plus forte, avoir un taux de végétalisation élevé se révèle être un avantage indéniable. De plus, végétaliser ne permet pas seulement à une ville d’améliorer ces facteurs environnementaux, il s’agit aussi d’un avantage social et de confort pour ces habitants. Par exemple : en libérant des phytoncides (molécules), les arbres auraient des vertus sur la diminution du stress et l’amélioration de nos défenses immunitaires. 
+
+***
+
+
+La végétalisation est porteuse de nombreux avantages. En général, végétaliser revient à apporter aux habitants une meilleure qualité de vie. A titre d'exemple, en libérant des phytoncides (molécules), les arbres auraient des vertus sur la diminution du stress et l’amélioration de nos défenses immunitaires. Aujourd’hui, à l'ère où les villes tentent d'allier développement urbain durable et attractivité économique, réussir à disposer d'un taux de végétalisation élevé en zone habitée dense, est révélateur d'une gestion moderne et idéale du territoire urbain. 
  
 
