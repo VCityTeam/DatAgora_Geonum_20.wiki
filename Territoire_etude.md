@@ -15,4 +15,6 @@ En effet, la partie ouest, à proximité du Rhône, est à la fois un damier du 
 
 <img align="right" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/partdieu3.png">
 
+
+
 Plus à l’est se trouve le quartier de la Part-Dieu, un quartier d’affaires réalisé dans les années 1960-1970, sur le principe de l’urbanisme de la dalle. On retrouve ici les grands principes de séparation des flux automobiles et piétons. L’espace public est ainsi très marqué, bien que de nombreux travaux ont lieu depuis plusieurs années pour apaiser le quartier. L'implantation du bâti en retrait de la rue est aussi une caractéristique marquante. Cette morphologie urbaine semble davantage convenir à l’implantation d’arbres. L’urbanisme de dalle permet une plus grande dissémination des espaces arborés et les récents projets urbains du quartier montrent de fortes possibilités de plantation d’arbres sur l’espace public.  
