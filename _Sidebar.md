@@ -48,6 +48,8 @@ IV. [Résultats](Resultats)
    
 V. [Visualisation des données](Visualisation_donnee)
 
+[Gestion de projet](Gestion_projet)
+
 [Ressources bibliographiques](Bibliographie)
 
  [[Contacts|contact]]
