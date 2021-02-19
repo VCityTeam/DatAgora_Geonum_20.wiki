@@ -13,6 +13,9 @@ Le 3ème arrondissement de Lyon est allongé d’ouest en est, allant du Rhône 
 En effet, la partie ouest, à proximité du Rhône, est à la fois un damier du XVIIIème et XIXème siècle, disposant de voiries de tailles variables, entre grandes avenues et petites rues, et un ancien quartier de faubourg, autour de la Place Gabriel Péri. Les rues y sont plus étroites et le bâti est globalement élevé sur l’ensemble de la zone.  La présence de végétation dans ce secteur se distingue par la présence de nombreux arbres d’alignements, mais aussi au sein de squares, sur les quais du Rhône et plus rarement en cœur d’îlots. 
 
 
+
+
+
 <img align="right" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/partdieu3.png">
 
 
