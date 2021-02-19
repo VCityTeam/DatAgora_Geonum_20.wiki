@@ -1,6 +1,6 @@
 ### La Charte de l'arbre
 
-<img align="left" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/chartedelarbre.jpg" width="250">
+<img align="left" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/chartedelarbre.jpg" width="300">
 
 La Charte de l’arbre est un outil rassemblant l’ensemble des acteurs du territoire de la Métropole de Lyon, dont les actions, les métiers ou la sensibilité sont en lien avec la question de l’arbre en ville. Conçue de manière à constituer un support de connaissances et de principes, elle a vocation à servir de guide dans une perspective d’amélioration et d’harmonisation des pratiques, assurance nécessaire à une protection durable des arbres composant le paysage de l’agglomération.
 
@@ -21,14 +21,19 @@ Dans cette perspective, le Grand Lyon considère que le développement urbain do
 ### Le Plan Canopé
 
 
-Le Plan Canopée est une initiative de la Métropole de Lyon dont l’objectif est de créer un lien entre la Charte de l’arbre et le Plan Climat Énergie Territorial. Ce plan destiné à développer et protéger la forêt urbaine, doit permettre de trouver des solutions qualitatives, naturelles et durables afin d’adapter la ville aux changements climatiques. L’intérêt est d’intensifier les efforts entrepris depuis plus de 25 ans en faveur de l’arbre citadin grâce à la sensibilisation et la mobilisation d’un nombre croissant d’acteurs et d’habitants de la Métropole lyonnaise.
+En 2017, la Métropole de Lyon a adopté un Plan Canopée, il s’agit du volet opérationnel de la Charte de l’arbre.
 
-<img align="right" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/arbresville.jpg" width="250">
+Le Plan Canopée est la déclinaison opérationnelle de la Charte de l’Arbre qui est un dispositif territorial partenarial associant plus de 120 acteurs publics, privés et associatifs de la Métropole de Lyon.
+
+Son objectif est de promouvoir les actions en faveur d’une meilleure connaissance des arbres du territoire de la Métropole de Lyon, d’une reconnaissance de leurs bienfaits, afin d’assurer leur protection et leur développement.
+
+<img align="right" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/arbresville.jpg" width="300">
 
 Le terme « Canopée » correspond à l’étage supérieur de la forêt directement influencé par les rayonnements du soleil. Il comprend les couronnes de feuilles de l’ensemble des arbres d’un territoire et forme dans les environnements urbains ce que l’on nomme une forêt diffuse. Cette partie de l’arbre est en charge de la photosynthèse, elle absorbe et séquestre le gaz carbonique tout en produisant et diffusant de la vapeur d’eau, ce processus bioclimatique est essentiel et participe au rafraîchissement de l’air. Le Plan Canopée fait donc référence à ce processus et s’inscrit dans une volonté d’utiliser au mieux ces phénomènes naturels au bénéfice des habitants de la Métropole.
 
 
 Progressivement le rôle de l’arbre, dans l’atténuation des effets d’îlot de chaleur urbain et la limitation de l’impact des canicules, s’est imposé comme une des solutions majeures à mettre en œuvre à l’échelle d’un territoire. Le Plan Canopée est donc concrètement destiné à intensifier le développement de surfaces ombragées par les arbres dans la Métropole au cours des prochaines décennies, surface qui est actuellement de 27% en moyenne. Il s’agit d’agir à toutes les échelles, dans tous les domaines et avec tous les partenaires pour essayer notamment de réduire la « fracture arboricole » entre l’ouest et l’est de l’agglomération.
+
 À l’ouest, territoire historiquement plus boisé et protégé par sa topographie mouvementée, l’objectif prioritaire sera de protéger les arbres et boisements existants et d’assurer le renouvellement des plantations.
 À l’est, des villes plus récentes, développées dans une plaine agricole se caractérisent par une présence d’arbres beaucoup plus faible. Il conviendra surtout de reboiser ce territoire grâce à des investissements publics et à la mobilisation des acteurs locaux.
 
