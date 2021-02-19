@@ -3,7 +3,7 @@
 
 Le Plan Canopée est une initiative de la Métropole de Lyon dont l’objectif est de créer un lien entre la Charte de l’arbre et le Plan Climat Énergie Territorial. Ce plan destiné à développer et protéger la forêt urbaine, doit permettre de trouver des solutions qualitatives, naturelles et durables afin d’adapter la ville aux changements climatiques. L’intérêt est d’intensifier les efforts entrepris depuis plus de 25 ans en faveur de l’arbre citadin grâce à la sensibilisation et la mobilisation d’un nombre croissant d’acteurs et d’habitants de la Métropole lyonnaise.
 
-<img align="right" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/arbresville.jpg" width="300">
+<img align="right" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/arbresville.jpg" width="250">
 
 Le terme « Canopée » correspond à l’étage supérieur de la forêt directement influencé par les rayonnements du soleil. Il comprend les couronnes de feuilles de l’ensemble des arbres d’un territoire et forme dans les environnements urbains ce que l’on nomme une forêt diffuse. Cette partie de l’arbre est en charge de la photosynthèse, elle absorbe et séquestre le gaz carbonique tout en produisant et diffusant de la vapeur d’eau, ce processus bioclimatique est essentiel et participe au rafraîchissement de l’air. Le Plan Canopée fait donc référence à ce processus et s’inscrit dans une volonté d’utiliser au mieux ces phénomènes naturels au bénéfice des habitants de la Métropole.
 
