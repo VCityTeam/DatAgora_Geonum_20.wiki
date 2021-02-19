@@ -8,7 +8,7 @@
    3. [Les objectifs du projet](Objectif_projet)
    
        1. [Description du projet](Description_projet)
-       2. [Le terrain d'étude](Terrain_etude)
+       2. [Le terrain d'étude](Territoire_etude)
        3. [Pourquoi végétaliser dans l’espace urbain ?](Végétaliser_urbain)
         
    4. [Caractérisation du projet](Caracterisation_projet)
