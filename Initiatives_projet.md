@@ -28,4 +28,4 @@ Pour aller plus loin : [https://blogs.grandlyon.com/plan-climat/](https://blogs.
 
 ### La Charte de l'arbre
 
-<img align="left" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/chartedelarbre.jpg" width="300">
+<img align="left" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/chartedelarbre.jpg" width="200">
