@@ -1,3 +1,23 @@
+### La Charte de l'arbre
+
+<img align="left" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/chartedelarbre.jpg" width="250">
+
+La Charte de l’arbre est un outil rassemblant l’ensemble des acteurs du territoire de la Métropole de Lyon, dont les actions, les métiers ou la sensibilité sont en lien avec la question de l’arbre en ville. Conçue de manière à constituer un support de connaissances et de principes, elle a vocation à servir de guide dans une perspective d’amélioration et d’harmonisation des pratiques, assurance nécessaire à une protection durable des arbres composant le paysage de l’agglomération.
+
+La Charte de l’arbre s’inscrit dans un contexte où 80% de la population française est urbanisée, le Grand Lyon rassemble à lui seul 59 communes et compte un peu plus de 1,4 millions d’habitants. Si la ville moderne est devenue de plus en plus fonctionnelle au cours du 20ème siècle, les politiques de développement n’ont intégré que récemment les problématiques de l’environnement et du cadre de vie. Il semble aujourd’hui nécessaire de chercher à améliorer le confort et l’attractivité de la Métropole ce qui passe par la prise en compte de la vulnérabilité du territoire.
+
+Dans cette perspective, le Grand Lyon considère que le développement urbain doit désormais œuvrer pour une réconciliation entre la nature et la ville. Cette réconciliation est la condition inhérente à un développement urbain durable. Le patrimoine arboré est en effet une composante active de la ville offrant de nombreux bénéfices et services (climatisation de la ville, participation à la gestion de l’eau, dépollution de l’air et des sols, bienfaits sur le psychisme, etc.) dont il nous faut prendre conscience pour valoriser au mieux la place de la nature en ville et nous en faire une alliée.
+
+
+
+
+***
+
+
+
+
+
+
 ### Le Plan Canopé
 
 
@@ -23,17 +43,3 @@ De manière concrète, le Plan Canopée s’articule autour de 4 axes majeurs :
 Cette politique de développement de la « forêt urbaine » poursuit des objectifs très variés et se caractérise par une relation particulière et différée au temps. Pour porter véritablement ses fruits, elle doit être soutenue sur le long terme. En effet, les 60 000 nouveaux arbres plantés par la Métropole depuis 25 ans commencent aujourd’hui seulement à offrir une véritable efficacité climatique. Ils permettront à eux seuls de doubler la surface des espaces publics ombragés d’ici 2030. Les arbres plantés dans les prochaines années n’auront à leur tour une efficacité climatique significative que dans une vingtaine d’années, d’où la nécessité d’anticiper. L’effort de mobilisation que propose le Plan Canopée prend donc comme objectif le bien-être des générations futures qui, entre 2050 et 2100 seront confrontés à la réalité de l’intensité des changements climatiques.
 
 Pour aller plus loin : [https://blogs.grandlyon.com/plan-climat/](https://blogs.grandlyon.com/plan-climat/)
-
-
-***
-
-
-### La Charte de l'arbre
-
-<img align="left" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/chartedelarbre.jpg" width="250">
-
-La Charte de l’arbre est un outil rassemblant l’ensemble des acteurs du territoire de la Métropole de Lyon, dont les actions, les métiers ou la sensibilité sont en lien avec la question de l’arbre en ville. Conçue de manière à constituer un support de connaissances et de principes, elle a vocation à servir de guide dans une perspective d’amélioration et d’harmonisation des pratiques, assurance nécessaire à une protection durable des arbres composant le paysage de l’agglomération.
-
-La Charte de l’arbre s’inscrit dans un contexte où 80% de la population française est urbanisée, le Grand Lyon rassemble à lui seul 59 communes et compte un peu plus de 1,4 millions d’habitants. Si la ville moderne est devenue de plus en plus fonctionnelle au cours du 20ème siècle, les politiques de développement n’ont intégré que récemment les problématiques de l’environnement et du cadre de vie. Il semble aujourd’hui nécessaire de chercher à améliorer le confort et l’attractivité de la Métropole ce qui passe par la prise en compte de la vulnérabilité du territoire.
-
-Dans cette perspective, le Grand Lyon considère que le développement urbain doit désormais œuvrer pour une réconciliation entre la nature et la ville. Cette réconciliation est la condition inhérente à un développement urbain durable. Le patrimoine arboré est en effet une composante active de la ville offrant de nombreux bénéfices et services (climatisation de la ville, participation à la gestion de l’eau, dépollution de l’air et des sols, bienfaits sur le psychisme, etc.) dont il nous faut prendre conscience pour valoriser au mieux la place de la nature en ville et nous en faire une alliée.
