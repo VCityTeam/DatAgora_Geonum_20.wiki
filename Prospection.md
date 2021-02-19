@@ -11,4 +11,4 @@ Pour commencer, il est donc nécessaire de caractériser le terrain d’étude. 
 Lorsque l’on fait de la prospection à travers un outil SIG, il est indispensable de ne pas se référer qu’aux dimensions spatiales des données. Les dimensions juridiques, naturalistes et politiques sont à prendre en compte ; et ces données sont difficilement mises en avant. C'est pourquoi il est nécessaire de pouvoir s'appuyer sur des textes fondamentaux comme la Charte de l’arbre, qui fait office de cahier des charges à respecter pour pouvoir ensuite introniser de la végétation en ville. Cela nous permet d’avoir un projet à référence multidimensionnelle.
  
 
-Cette exploration méthodologique nous as permis ensuite de dégager certaines problématiques au projet : problématique
+Cette exploration méthodologique nous as permis ensuite de dégager plusieurs problématiques pour ce projet : [Mise en place d’une problématique](Problématique)
