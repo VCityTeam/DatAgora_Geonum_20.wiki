@@ -7,7 +7,7 @@ Grâce à nos compétences en SIG, nous proposons à l'issue de cette collaborat
 
 
 
-Ce projet, encadré par Anne Laverty, est également le moyen de nous faire travailler et collaborer "en mode projet". Vous retrouverez tout le suivi et la gestion du projet **ici**. Savoir être à l'écoute, trouver sa place dans le groupe, échanger régulièrement avec son commanditaire, apporter des idées et des résultats, voilà les objectifs personnels et professionnels qui sous-tendent le projet.
+Ce projet, encadré par Anne Laverty, est également le moyen de nous faire travailler et collaborer "en mode projet". Vous retrouverez tout le suivi et la gestion du projet **ici**. Savoir être à l'écoute, trouver sa place dans le groupe, échanger régulièrement avec son commanditaire, apporter des idées et des résultats, gérer le temps imparti... Voilà des objectifs personnels et professionnels qui sous-tendent le projet.
 
 
 
