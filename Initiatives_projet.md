@@ -24,4 +24,8 @@ Cette politique de développement de la « forêt urbaine » poursuit des object
 
 Pour aller plus loin : [https://blogs.grandlyon.com/plan-climat/](https://blogs.grandlyon.com/plan-climat/)
 
+
+
 ### La Charte de l'arbre
+
+<img align="left" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/chartedelarbre.jpg" width="300">
