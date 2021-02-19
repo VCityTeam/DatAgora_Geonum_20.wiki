@@ -10,5 +10,7 @@ Grâce à nos compétences en SIG, nous proposons à l'issue de cette collaborat
 Ce projet, encadré par Anne Laverty, est également le moyen de nous faire travailler et collaborer "en mode projet". Vous retrouverez tout le suivi et la gestion du projet **ici**. Savoir être à l'écoute, trouver sa place dans le groupe, échanger régulièrement avec son commanditaire, apporter des idées et des résultats, gérer le temps imparti... Voilà des objectifs personnels et professionnels qui sous-tendent le projet.
 
 
+De plus, comme ce projet s'inscrit dans une démarche de partage et de diffusion des connaissances sur le sujet, Gilles Gesquière nous a ouvert un espace sur GitHub afin de documenter notre avancée. L'objectif ici est de créer une sorte de wikipédia disponible pour toutes personne voulant reproduire notre étude, sur un autre terrain. Nous avons donc fait en sorte dans notre méthodologie de préciser les difficultés rencontrées et les biais relatifs aux données, pour que d'autres puissent s'imprégner de ce travail.
+
 
 Un dernier objectif qui a émergé au cours de ce projet est celui du regard critique sur la donnée : sa disponibilité, sa fiabilité, sa dimension temporelle...
