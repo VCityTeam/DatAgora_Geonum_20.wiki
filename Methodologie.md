@@ -10,7 +10,7 @@ Nous détaillons ici pour chaque élément de l’espace urbain les données dis
 
 ***
 
-# Le territoire urbain en **surface** se caractérise par 4 types d’espaces :
+# Le territoire urbain en surface se caractérise par 4 types d’espaces :
 
 
 ## Le bâti
@@ -151,11 +151,51 @@ __Géotraitement : Aucuns__
 ***
 
 
-# Le territoire urbain de **sous-sol** est caractérisé par ces éléments :
+# Le territoire urbain en sous-sol est caractérisé par ces éléments :
 
+##Les réseaux de transport
+Ce réseau est présent dans la couche des chaussées et est donc de fait exclu des potentiels de plantation.
 
+Données dispos : Couche PVO Chaussée Trottoirs, Data Grand Lyon, 2016 MAJ journalière
 
+__Géotraitement : Aucuns__
 
+*Problèmes : Aucuns*
 
+###Les parkings souterrains
+
+Données dispos : Accès des parkings Lyon Parc Auto de la Métropole de Lyon, Data Grand Lyon, 2019
+
+__Géotraitement : Réaliser un pictogramme informant qu’un élément empêche la plantation d’arbre__
+
+*Problèmes : Manque de précision*
+
+###Le métro
+Pour le métro, nous prenons le parti de ne pas planter d’arbre sur le passage du tunnel. Bien que leur profondeur varie sur le parcour, nous n’avons pas cette information.La largeur des ballastes étant de 2,9 m sur le réseau, nous optons pour une zone  tampon de 7 m autour du tracé du tunnel.
+
+Données dispos : Lignes de métro et funiculaire du réseau Transports en Commun Lyonnais, Data Grand Lyon, 2019
+Entrées/sorties des stations de Métro du réseau Transports en Commun Lyonnais, 2015
+
+__Géotraitement : Création d’une zone tampon de 7 m autour du tracé à exclure des potentiels de plantation d’arbre__
+
+*Problèmes : Aucuns*
+
+## Les réseaux d’eau
+
+###Les conduites d'eau
+
+Données dispos : DICT
+
+__Géotraitement : Extraire les données DICT sur AutoCad, importer sous QGIS__
+
+*Problèmes : La donnée n’est pas en format shape et demande à être retravaillée. Certaines données ne sont pas en format vecteur. La tâche est très lourde, les fichiers sont sur de petites emprise et réaliser ce travail à l’échelle d’un arrondissement demande une charge de travail trop importante*
+
+##L’assainissement 
+
+Données dispos : Couche ASSCANAP
+
+__Géotraitement : Création d’une zone tampon égale à la largeur de la canalisation__
+
+*Problèmes : Nous ne pourrons utiliser que cette couche car les connecteurs (canalisations reliant les bâtiments) ne disposent pas de champs de largeur*
 
 
