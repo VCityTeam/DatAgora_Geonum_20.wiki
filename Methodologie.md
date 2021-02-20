@@ -91,25 +91,27 @@ __Géotraitement : Aucuns__
 ___
 
 ## Le mobilier urbain
-Données ponctuelles du Data Grand Lyon (représente principalement les abris et les panneaux publicitaires).
-Ajouter les parcs à vélos (ponctuel donc peut être pas fiable , éviter de les ajouter ?). Pas de données, simple entité ponctuelle. 
-Ne pas prendre en compte lors du MASK, mais ensuite pourquoi pas représenter le ponctuel pour dire de faire attention. 
-On ne plante pas d’arbre à cet endroit.
-Les bouches de métros (Données Data Grand Lyon).
-Les accès aux parkings (Données Data Grand Lyon, peu fiable secteur Part Dieu).
-Données dispos : mobilier urbain >2m2 ; escalier d’accès au sous-sol (métro ; parking)
+Le site Data Grand Lyon offre des couches ponctuelles sur le mobilier urbain supérieur à 2 m². Comme les éléments présents ont des tailles et des emprises au sol difficilement retranscriptible dans un SIG, nous choisissons de ne pas les inclure à la couche d’impossibilité d’implantation. Cependant nous pensons représenter ces informations avec des pictogrammes signalant qu’il y a un élément présent à cet endroit qu’il faut prendre en compte. Dans ces éléments, nous incluons les parcs de stationnement Vélo’v. 
 
-__Géotraitement : Inclure le mobilier aux espaces de plantation impossible__
+Données dispos : Mobilier urbain de la Métropole de Lyon, Data Grand Lyon, 2020
+Stations Vélo'v de la Métropole de Lyon, Data Grand Lyon, 2011 MAJ journalière
+
+__Géotraitement : Réaliser un pictogramme informant qu’un élément empêche la plantation d’arbre__
+
+*Problèmes : Manque de précision*
+
 ___
 
 ## Les arbres d’alignement 
 On ne plante pas d’arbre à cet endroit.
 On prend en considération la canopée de la voirie pour planter un arbre : on ne plante pas d’arbre sous la canopée. 
-Données dispos : canopé avec les données EVA 2015 (espaces végétaux artificialisés)
+Tous les arbres ne sont pas intégrés à la couche EVA sur la canopé. Il s’agit alors de la compléter. 
+
+Données dispos : Arbres d'alignement de la Métropole de Lyon, Data Grand Lyon, 2011 MAJ mensuelles
 
 __Géotraitement : Faire un tampon de 3m autour de la canopé et inclure aux espaces de plantation impossible__
 
-
+*Problèmes : Aucuns*
 
 # Les espaces verts 
 
