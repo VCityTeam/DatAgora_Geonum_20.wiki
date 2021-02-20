@@ -8,6 +8,8 @@ La méthodologie technique revient à projeter les zones où il n’est pas poss
 Nous détaillons ici pour chaque élément de l’espace urbain les données disponibles, comment nous pensons les exploiter via le logiciel SIG QGIS (géotraitement) et les obstacles rencontrés. 
 
 
+***
+
 **Le territoire urbain se caractérise par 4 types d’espaces :**
 
 
@@ -145,15 +147,17 @@ __Géotraitement : Aucuns__
 
 *Problèmes : Aucuns*
 
-## Zones à identifier avec géotraitement
-Ces zones sont adéquates pour pouvoir planter des arbres. Utilisation de la banque de données Urban Atlas 2011. Il s’agit d’une BD en Open Data réalisée par télédétection répertoriant l’occupation des sols des grandes villes européennes. 
-Données dispos : Urban Atlas 2011, données où la variable ITEM est “Land without current use”
 
-__Géotraitement : intégration de base aux espaces végétalisables__
+***
 
-
+***
+**Le territoire urbain de sous-sol est caractérisé par ces éléments :**
 
 
 
 
 
+
+
+
+***
