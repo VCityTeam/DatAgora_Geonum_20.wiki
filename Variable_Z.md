@@ -12,7 +12,7 @@ Importer les deux couches sur QGIS
 
 Faire une intersection des deux couches avec celle de la commune pour n’avoir que la zone souhaitée, puis renommer les couches pour qu’elles soient reconnaissables.
 
-<img align="left" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/Z2.png" width = "550">
+<img align="left" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/Z2.png" width = "560">
 
 <img align="right" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/Z3.png">
 
