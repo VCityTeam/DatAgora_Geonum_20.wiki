@@ -32,15 +32,19 @@ Dans un premier temps, en observant la donnée, nous notons quelques corrections
 * Le PLU permet que certaines rues ne comportent pas de limites de hauteur pour leurs bâtiments. Dans ce cas, la valeur est “SANS”. Pour pouvoir malgré tout calculer un indice, nous optons pour coder cette valeur avec le chiffre “50”. Cette valeur nous semble réaliste dans un quartier d’affaires, aux projets de gratte-ciel.
 
 Sur le tableur, avec la formule “UNIQUE”, nous listons les codes de tronçons de rue. 
+
 <img align="center" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/Z6.png">
 
 Avec la formule “RECHERCHEV”, nous allons chercher la largeur du tronçon.
+
 <img align="center" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/Z7.png">
 
 Puis, avec la fonction “MOYENNE.SI”, nous allons chercher la moyenne des hauteurs réglementaires des bâtiments sur les tronçons.
+
 <img align="center" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/Z8.png">
 
 Enfin, nous pouvons calculer le rapport entre la largeur de la rue et sa hauteur réglementaire dans une nouvelle colonne. 
+
 <img align="center" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/Z9.png">
 
 
