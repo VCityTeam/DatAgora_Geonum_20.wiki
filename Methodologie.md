@@ -150,7 +150,6 @@ __Géotraitement : Aucuns__
 
 ***
 
-***
 
 # Le territoire urbain de **sous-sol** est caractérisé par ces éléments :
 
@@ -160,5 +159,3 @@ __Géotraitement : Aucuns__
 
 
 
-
-***
