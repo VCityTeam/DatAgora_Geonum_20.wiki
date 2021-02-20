@@ -24,35 +24,20 @@
 | Couche | Disponibilité | Data | Intérêt |
 |:-:|:-:|:-:|:-:|
 | Métro| Open Source | [DataGrandLyon](https://transport.data.gouv.fr/datasets/horaires-theoriques-du-reseau-transports-en-commun-lyonnais-1) | Objets urbains contraignants liés à l'implantation du métro (bouches d'aération, cables d'alimentation, réseau peu profond empêchant l'enracinement)
-| Canalisations|  |  | Intérêt | Ne permet pas un bon enracinement des arbres
-
-
-
-**_L'envrionnement climatique/météorologique_**
-
-| Couche | Disponibilité | Data |
-|:-:|:-:|:-:|
-| Précipitations | Partielle, uniquement des relevés à Gerland ; Fourvière et à la Doua | [DataGrandLyon](https://data.grandlyon.com/jeux-de-donnees/pluviometrie-metropole-lyon/donnees) |
-| Ensoleillement | Besoin d'un accès de la Métropole | [DataGrandLyon](https://data.grandlyon.com/articles/le-cadastre-solaire-de-la-metropole-de-lyon) |
-| Indice de canopée | Oui | [DataGrandLyon](https://data.grandlyon.com/jeux-de-donnees/parcs-places-jardins-indice-canopee-metropole-lyon/info)|
-
-
-
-**_L'environnement paysager_**
-
-| Couche | Disponibilité | Data |
-|:-:|:-:|:-:|
-| Travaux en perspective | Oui | Data | [DataGrandLyon](https://data.grandlyon.com/jeux-de-donnees/prevision-travaux-metropole-lyon/donnees) + DICT
-| Zones patrimoniales | Oui | [DataGrandLyon](https://pluh.grandlyon.com/)|
-
+| Canalisations|  |  | Ne permet pas un bon enracinement des arbres
 
 
 **_La réglementation_**
 
-| Couche | Disponibilité | Data |
-|:-:|:-:|:-:|
-| Limites espaces public/privé | Oui | Cadastre Lyon |
-| Zones patrimoniales | Oui | [DataGrandLyon](https://pluh.grandlyon.com/)|
+| Couche | Disponibilité | Data | Intérêt
+|:-:|:-:|:-:|:-:|
+| Limites espaces public/privé | Open Source | Cadastre Lyon | Possibilité d'implanter des arbres dans le domaine public mais nécessité d'accord pour le privé
+
+**_Général_**
+
+| Couche | Disponibilité | Data | Intérêt
+|:-:|:-:|:-:|:-:|
+| Arrondissements | Open Source | [DataGrandLyon](https://www.data.gouv.fr/fr/datasets/arrondissements-de-lyon/) | Cerner la zone du projet
 
 
 
