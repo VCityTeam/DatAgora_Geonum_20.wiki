@@ -49,19 +49,24 @@ ___
 
 ## Les voies de circulation vélo
 Notre idée initiale était de ne pas inclure ces espaces dans les potentiels de plantation. Or, la donnée relative aux voies cyclables est linéaire et renseigne simplement les rues concernées par ce type de voies. Du fait de l’absence d’information spatiale précise, nous n’incluons pas ces cheminements à notre masque positif. 
-Données dispos : BD Topo 
 
-__Géotraitement :  Inclure les voies aux espaces de plantation impossible__
+Données dispos : Aménagement cyclable de la Métropole de Lyon, Data Grand Lyon, 2011 MAJ journalière
 
-*Problèmes : Données de très mauvaise qualité, difficilement exploitables*
+__Géotraitement :  Aucuns__
+
+*Problèmes : Données de mauvaise qualité géographique, difficilement exploitables*
 ___
 
 ## Les voies ferrées & terrains sncf
-On ne plante pas d’arbre à cet endroit.
-Utilisation de la banque de données Urban Atlas 2011. Il s’agit d’une BD en Open Data réalisée par télédétection répertoriant l’occupation des sols des grandes villes européennes. 
-Données dispos : Urban Atlas 2011, données où la variable ITEM est “Railways and associated lands”
+Nous choisissons d’exclure ces parcelles des options de plantation. Il n’est pas possible de planter sur l’emprise des ballastes de la SNCF, qui ont une largeur de 2.6 m. Les terrains SNCF sont plus larges que les simples voies ferrées. Face aux normes propres à la SNCF et bien qu’il est techniquement possible de planter des arbres sur ces terrains, nous choisissons de les exclure. 
+Les voies sont représentées par des lignes. Dans la table attributaire il est possible de savoir combien de voies comportent une ligne.
+ 
+Données dispos : IGN, BD Topo, 2018 ; Orthophotographie de la Métropole de Lyon, Data Grand Lyon, 2018
 
-__Géotraitement : Inclure les voies aux espaces de plantation impossible__
+__Géotraitement : Inclure les voies aux espaces de plantation impossible : création d’un buffer autour de chaque de voie de 2,6m pour respecter la législation. 
+Afin d’harmoniser et d’avoir des polygones sans trous, nous allons recréer les polygones par dessus les différentes zones tampons.__
+
+*Problèmes : Difficulté d’avoir un rendu correct sans reprise de géométrie*
 ___
 
 ## Les voies de tramway
