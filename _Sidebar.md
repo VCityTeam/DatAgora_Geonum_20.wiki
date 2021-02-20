@@ -44,11 +44,14 @@ IV. [Résultats](Resultats)
    1. [Interprétation](Interpretation_resultats)
    
    1. [Ouverture](Ouverture)
+
+       1. [Enjeux, limites, critiques](Enjeux_limites_critiques)
+       1. [Inclure la variable Z](Variable_Z)
+       1. [Les pistes non explorées](Pistes_non_explorées)
    
    
 V. [Visualisation des données](Visualisation_donnee)
 
-[Gestion de projet](Gestion_projet)
 
 [Ressources bibliographiques](Bibliographie)
 
