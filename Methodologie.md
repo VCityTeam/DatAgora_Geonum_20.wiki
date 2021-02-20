@@ -70,18 +70,24 @@ Afin d’harmoniser et d’avoir des polygones sans trous, nous allons recréer 
 ___
 
 ## Les voies de tramway
-On ne plante pas d’arbre à cette endroit
-Données dispos : Sytral
+On ne plante pas d’arbre à cet endroit. Avec observation de l’orthophotographie, on remarque une occupation du sol d’une largeur de 7 m des voies de tramway. 
 
-__Géotraitement : Inclure les voies aux espaces de plantation impossible__
+Données dispos : Lignes de tramway du réseau Transports en Commun Lyonnais, Data Grand Lyon, 2019 ;  Orthophotographie de la Métropole de Lyon, Data Grand Lyon, 2018
+
+__Géotraitement : Création d’une zone tampon de 3,5 m sur chaque voie de tramway. Inclure les voies aux espaces de plantation impossible__
+
+*Problèmes : Aucuns*
 ___
 
 ## Le stationnement en surface
 L’intégralité des stationnement en surface représente un potentiel de plantation d’arbres. La réduction des capacité de stationnement est une piste intéressante pour verdir l’espace public.
-Demander les données au Grand Lyon. Sinon demander s’il est possible sur les parkings (exemple : exploité en fonction de la surface : données dispo sur Data Grand Lyon.
-Données dispos : ?
+Ces espaces seront de fait inclus, comme les espaces piétons, à la couche de potentiel de plantation. 
 
-*Problèmes : données manquantes*
+Données dispos : Aucunes
+
+__Géotraitement : Aucuns__
+
+*Problèmes : Données manquantes*
 ___
 
 ## Le mobilier urbain
