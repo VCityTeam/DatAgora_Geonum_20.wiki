@@ -1,17 +1,21 @@
 ###### Mise en place d’une méthodologie
 
 
-Comme défini auparavant, nous avons caractérisé l’espace pour connaître de quoi il se constitue. Pour réaliser la méthodologie de notre projet nous avons choisi la démarche de l’établir en fonction des types d'espaces : le bâti ; la voirie ; les espaces verts ; les terrains non aménagés
+Comme défini auparavant, nous avons caractérisé l’espace pour connaître de quoi il se constitue. Pour réaliser la méthodologie de notre projet nous avons choisi de l’établir en fonction des types d'espaces en surface : le bâti ; la voirie ; les espaces verts ; les terrains non aménagés.
 
 La méthodologie technique revient à projeter les zones où il n’est pas possible de planter un arbre, une par une. Puis lorsque toutes sont affichées, il faudra les fusionner et les soustraire à l’ensemble de la zone d’étude. Alors, le résultat présentera les lieux où il sera possible de planter un arbre.
 
-Le territoire urbain se caractérise par 4 types d’espaces :
+Nous détaillons ici pour chaque élément de l’espace urbain les données disponibles, comment nous pensons les exploiter via le logiciel SIG QGIS (géotraitement) et les obstacles rencontrés. 
+
+
+**Le territoire urbain se caractérise par 4 types d’espaces :**
 
 
 # Le bâti
 Le bâti est une composante importante de l’espace urbain, nous avons choisi de ne pas l’exploiter au cours de ce projet pour éventuellement planter des arbres sur les toits et les façades. Toutefois, comme l’espace urbain se fait de plus en plus riche, selon nous c’est une perspective intéressante à étudier dans le futur afin d’implanter plus de verdure dans nos villes. 
 Pour constituer notre masque final, nous allons donc choisir de l’extraire des possibilités de plantation. 
-Données dispos : Couche bâti de la BD Topo 69 datant de 2019.
+
+Données dispos : IGN, BD Topo 69, 2019
 
 __Géotraitement : insertion de la couche__
 
@@ -19,30 +23,32 @@ __Géotraitement : insertion de la couche__
 
 
 # La voirie 
-Pour la voirie, l’accès à une donnée précise spatiale des voies est difficile, voire impossible. Bien que nous disposons des largeurs de voie, il n’est pas possible de définir au sol avec précision leurs limites ainsi que leur affectation lors du traitement vectoriel.
+Pour la voirie, l’accès à une donnée précise spatiale des voies est difficile, voire impossible. Bien que nous disposons des largeurs de voies, il n’est pas possible de définir au sol avec précision leurs limites ainsi que leur affectation (voie cyclable, cheminement piéton; etc). 
 
 
-## Les trottoirs & cheminements piétons (places, esplanades…)
-En fonction de la fréquentation d’un trottoir, d’une place, ces espaces peuvent caractériser un potentiel de plantation d’arbres. Impossible d’ajouter un arbre sur les trottoirs inférieur à 2m de large (hypothèse que l’on donne). Donc ne pas prendre en compte les trottoirs inférieurs de moins de 2m pour planter des arbres. 
-Données dispos : couche bâti, trottoirs
+## Les cheminements piétons (trottoirs, places, esplanades…)
+Notre idée initiale était de prendre en compte la largeur du cheminement piéton et sa fréquentation pour déterminer si une plantation d’arbre est possible. Nous pensons qu’il n’est pas possible d’ajouter un arbre sur les trottoirs inférieur à 2m de large (hypothèse que l’on donne). Aussi, nous pensons que la fréquentation d’une rue par les piétons détermine les possibilités d’implantation d’un arbre.
+Nous sommes cependant confrontés au problème du manque de données géographiques sur ces espaces. En effet, nous n’avons pas trouvé de couches qui délimite précisément leur implantation. Il n’existe pas de données quantifiant les flux d’individus par rue. Dans le cadre de cette étude où nous cherchons à obtenir un potentiel étendu des plantations d’arbre, nous décidons donc d’inclure l’ensemble de ces espaces en possibilité de plantation. 
 
-__Géotraitement : créer des polygones entre les lignes de trottoir et le bâti__
+Données dispos : Aucune
 
-*Problèmes : les stationnements sont parfois inclus et parfois exclus, toutes les bordures de trottoir ne sont pas représentées* 
+__Géotraitement : Ces espaces sont inclus dans la couche positive de plantation d’arbres__
+
+*Problèmes : Manque de données spatiales sur ces espaces* 
 ____
 
 ## Les voies de circulation auto
-(Ok pour calculer le potentiel de plantation raster, pas pour potentiel vecteur) 
-La largeur minimale d’une voie de circulation (pour un sens de circulation) est de 3m. Nous conservons le nombre de voies en estimant qu’il faut une largeur minimale de 4m par voie (en gros pour être large). Si la voirie est plus large que 4m et permet d’obtenir un résidu d’au moins 1m, on considère que l’on peut planter un arbre sur cet espace. 
-Données dispos : ?
+Nous ne disposons pas d’une couche polygonale de la voirie mais d’une couche linéaire. Nous décidons d’étudier la plantation d’arbres en réduisant au maximum le nombre de voies de circulation. Pour les rues à 2 voies de circulation, nous avons pris le parti de réduire leur nombre à 1. Pour les voies de plus de 2 voies, nous avons ramené leur nombre à 2. 
 
-__Géotraitement (raster) : à partir de l’attribut sens de circulation, calculer un rapport avec la largeur de la voie__
+Données dispos : Couche PVO Chaussée Trottoirs,Data Grand Lyon, 2016 MAJ journalière
 
-*Problèmes : il faudrait une couche voirie précise si on souhaite avoir un résultat vecteur*
+__Géotraitement (raster) : Création d’une zone tampon autour de la ligne en fonction de la largeur de la voie indiquée, pour représenter la voirie existante. Création d’une autre zone tampon définie sur la largeur de voirie réduite. Différence entre ces deux zones. Cette différence est le potentiel de plantation d’arbres__
+
+*Problèmes : Manque de précision d’une donnée linéaire et non en polygone*
 ___
 
 ## Les voies de circulation vélo
-On ne plante pas d’arbre à cet endroit 
+Notre idée initiale était de ne pas inclure ces espaces dans les potentiels de plantation. Or, la donnée relative aux voies cyclables est linéaire et renseigne simplement les rues concernées par ce type de voies. Du fait de l’absence d’information spatiale précise, nous n’incluons pas ces cheminements à notre masque positif. 
 Données dispos : BD Topo 
 
 __Géotraitement :  Inclure les voies aux espaces de plantation impossible__
