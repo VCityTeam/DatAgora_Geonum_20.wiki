@@ -6,3 +6,15 @@ Comme dit précédemment, le 3ème arrondissement de Lyon présente des formes u
 
 ## Présentation de la donnée
 Importer les deux couches sur QGIS
+
+<img align="center" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/Z1.png">
+
+
+Faire une intersection des deux couches avec celle de la commune pour n’avoir que la zone souhaitée, puis renommer les couches pour qu’elles soient reconnaissables.
+
+<img align="left" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/Z2.png">
+
+<img align="right" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/Z3.png">
+
+<img align="right" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/Z4.png">
+
