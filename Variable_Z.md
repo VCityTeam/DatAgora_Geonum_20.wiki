@@ -18,3 +18,12 @@ Faire une intersection des deux couches avec celle de la commune pour n’avoir 
 
 <img align="right" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/Z4.png">
 
+## Joindre les couches par attributs le plus proche
+
+Effectuer une jointure d’attributs par le plus proche. Il faut alors définir les deux couches intersectées en entrée, puis un nombre de voisins à prendre en compte. Ici, nous optons pour la valeur 4 car certains tronçons de rues peuvent avoir plusieurs façades de valeurs différentes. Nous sélectionnons la distance maximale de 10 m, pour être certain que les façades soient incluses.
+
+En sortie, nous obtenons une nouvelle couche de jointure. Nous supprimons les champs inutiles et conservons les identifiants de la rue, son nom, sa largeur et la hauteur maximale au PLU.
+
+
+
+
