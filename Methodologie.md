@@ -113,33 +113,37 @@ __Géotraitement : Faire un tampon de 3m autour de la canopé et inclure aux esp
 
 *Problèmes : Aucuns*
 
-# Les espaces verts 
+# Les espaces naturels
 
 
 ## Les arbres
 En se basant sur la charte de l’arbre, on prend en considération la canopée pour planter un nouvel arbre : on ne plante pas d’arbre sous la canopée.
-Données dispos : canopé avec les données EVA 2015 (espaces végétaux artificialisés)
+
+Données dispos : Canopé avec les données EVA 2015 (espaces végétaux artificialisés)
 
 __Géotraitement : Faire un tampon de 3m autour de la canopé et inclure aux espaces de plantation impossible__
+
+*Problèmes : La couche n’est que partiellement complète. Bien qu’elle soit exhaustive, on s’aperçoit en la comparant avec une orthophotographie que certains arbres ne sont pas pris en compte*
 ___
 
 ## Les prairies et espaces dégagés 
-Différentes types de strates sur la couche EVA2015 3STR : 
-1 : Strate arborée 
-2 : Strate arbustive 
-3 : Strate herbacée
-
-Pour les espaces végétalisés, nous ne pouvons donc que planter des arbres sur la strate herbacée : pour cela nous allons extraire la strate de la couche pour pouvoir ensuite regarder où il est possible de planter des arbres. 
-En obtenant cette couche il est possible de voir la strate herbacée d’espace public et privé. 
-Cas précis : il est possible d’identifier la strate herbacée 
+Nous prenons le parti qu’un espace de prairie peut accueillir des arbres, sans contraintes apparentes. Ainsi, ils sont de fait inclus dans la couche des possibilités de plantation.
+ 
 Données dispos : Couche EVA
 
-__Géotraitement : Intégration des strates dans les possibilités de plantation__
+__Géotraitement : Aucuns__
 
+*Problèmes : Aucuns*
 
 
 # Les Terrains non aménagés (terrains vagues)
+Nous prenons le parti que les terrains non aménagés peuvent accueillir des arbres, sans contraintes apparentes. Ainsi, ils sont de fait inclus dans la couche des possibilités de plantation.
 
+Données dispos : Urban Atlas 2011, données où la variable ITEM est “Land without current use”
+
+__Géotraitement : Aucuns__
+
+*Problèmes : Aucuns*
 
 ## Zones à identifier avec géotraitement
 Ces zones sont adéquates pour pouvoir planter des arbres. Utilisation de la banque de données Urban Atlas 2011. Il s’agit d’une BD en Open Data réalisée par télédétection répertoriant l’occupation des sols des grandes villes européennes. 
