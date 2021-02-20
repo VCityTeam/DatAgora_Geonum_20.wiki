@@ -190,12 +190,56 @@ __Géotraitement : Extraire les données DICT sur AutoCad, importer sous QGIS__
 
 *Problèmes : La donnée n’est pas en format shape et demande à être retravaillée. Certaines données ne sont pas en format vecteur. La tâche est très lourde, les fichiers sont sur de petites emprise et réaliser ce travail à l’échelle d’un arrondissement demande une charge de travail trop importante*
 
-## L’assainissement 
+### L’assainissement 
 
 Données dispos : Couche ASSCANAP
 
 __Géotraitement : Création d’une zone tampon égale à la largeur de la canalisation__
 
 *Problèmes : Nous ne pourrons utiliser que cette couche car les connecteurs (canalisations reliant les bâtiments) ne disposent pas de champs de largeur*
+
+## Les réseaux de communication
+
+### Le téléphone
+
+Données dispos : DICT
+
+__Géotraitement : Extraire les données DICT sur AutoCad, importer sous QGIS__
+
+*Problèmes : La donnée n’est pas en format shape et demande à être retravaillée. Certaines données ne sont pas en format vecteur. La tâche est très lourde, les fichiers sont sur de petites emprise et réaliser ce travail à l’échelle d’un arrondissement demande une charge de travail trop importante*
+
+### La fibre optique
+
+Données dispos : DICT
+
+__Géotraitement : Extraire les données DICT sur AutoCad, importer sous QGIS__
+
+*Problèmes : La donnée n’est pas en format shape et demande à être retravaillée. Certaines données ne sont pas en format vecteur. La tâche est très lourde, les fichiers sont sur de petites emprise et réaliser ce travail à l’échelle d’un arrondissement demande une charge de travail trop importante*
+
+## Les réseaux d’énergie
+
+Données dispos : DICT
+
+__Géotraitement : Extraire les données DICT sur AutoCad, importer sous QGIS__
+
+*Problèmes : La donnée n’est pas en format shape et demande à être retravaillée. Certaines données ne sont pas en format vecteur. La tâche est très lourde, les fichiers sont sur de petites emprise et réaliser ce travail à l’échelle d’un arrondissement demande une charge de travail trop importante*
+
+### L'électricité
+
+Données dispos : DICT
+
+__Géotraitement : Extraire les données DICT sur AutoCad, importer sous QGIS__
+
+*Problèmes : La donnée n’est pas en format shape et demande à être retravaillée. Certaines données ne sont pas en format vecteur. La tâche est très lourde, les fichiers sont sur de petites emprise et réaliser ce travail à l’échelle d’un arrondissement demande une charge de travail trop importante*
+
+### Le gaz
+
+Données dispos : DICT
+
+__Géotraitement : Extraire les données DICT sur AutoCad, importer sous QGIS__
+
+*Problèmes : La donnée n’est pas en format shape et demande à être retravaillée. Certaines données ne sont pas en format vecteur. La tâche est très lourde, les fichiers sont sur de petites emprise et réaliser ce travail à l’échelle d’un arrondissement demande une charge de travail trop importante*
+
+
 
 
