@@ -10,10 +10,10 @@ Nous détaillons ici pour chaque élément de l’espace urbain les données dis
 
 ***
 
-**Le territoire urbain se caractérise par 4 types d’espaces :**
+# Le territoire urbain en **surface** se caractérise par 4 types d’espaces :
 
 
-# Le bâti
+## Le bâti
 Le bâti est une composante importante de l’espace urbain, nous avons choisi de ne pas l’exploiter au cours de ce projet pour éventuellement planter des arbres sur les toits et les façades. Toutefois, comme l’espace urbain se fait de plus en plus riche, selon nous c’est une perspective intéressante à étudier dans le futur afin d’implanter plus de verdure dans nos villes. 
 Pour constituer notre masque final, nous allons donc choisir de l’extraire des possibilités de plantation. 
 
@@ -24,11 +24,11 @@ __Géotraitement : insertion de la couche__
 *Problèmes : À réception, problème de géométrie de la couche. Travail de correction effectué*
 
 
-# La voirie 
+## La voirie 
 Pour la voirie, l’accès à une donnée précise spatiale des voies est difficile, voire impossible. Bien que nous disposons des largeurs de voies, il n’est pas possible de définir au sol avec précision leurs limites ainsi que leur affectation (voie cyclable, cheminement piéton; etc). 
 
 
-## Les cheminements piétons (trottoirs, places, esplanades…)
+### Les cheminements piétons (trottoirs, places, esplanades…)
 Notre idée initiale était de prendre en compte la largeur du cheminement piéton et sa fréquentation pour déterminer si une plantation d’arbre est possible. Nous pensons qu’il n’est pas possible d’ajouter un arbre sur les trottoirs inférieur à 2m de large (hypothèse que l’on donne). Aussi, nous pensons que la fréquentation d’une rue par les piétons détermine les possibilités d’implantation d’un arbre.
 Nous sommes cependant confrontés au problème du manque de données géographiques sur ces espaces. En effet, nous n’avons pas trouvé de couches qui délimite précisément leur implantation. Il n’existe pas de données quantifiant les flux d’individus par rue. Dans le cadre de cette étude où nous cherchons à obtenir un potentiel étendu des plantations d’arbre, nous décidons donc d’inclure l’ensemble de ces espaces en possibilité de plantation. 
 
@@ -39,7 +39,7 @@ __Géotraitement : Ces espaces sont inclus dans la couche positive de plantation
 *Problèmes : Manque de données spatiales sur ces espaces* 
 ____
 
-## Les voies de circulation auto
+### Les voies de circulation auto
 Nous ne disposons pas d’une couche polygonale de la voirie mais d’une couche linéaire. Nous décidons d’étudier la plantation d’arbres en réduisant au maximum le nombre de voies de circulation. Pour les rues à 2 voies de circulation, nous avons pris le parti de réduire leur nombre à 1. Pour les voies de plus de 2 voies, nous avons ramené leur nombre à 2. 
 
 Données dispos : Couche PVO Chaussée Trottoirs,Data Grand Lyon, 2016 MAJ journalière
@@ -49,7 +49,7 @@ __Géotraitement (raster) : Création d’une zone tampon autour de la ligne en 
 *Problèmes : Manque de précision d’une donnée linéaire et non en polygone*
 ___
 
-## Les voies de circulation vélo
+### Les voies de circulation vélo
 Notre idée initiale était de ne pas inclure ces espaces dans les potentiels de plantation. Or, la donnée relative aux voies cyclables est linéaire et renseigne simplement les rues concernées par ce type de voies. Du fait de l’absence d’information spatiale précise, nous n’incluons pas ces cheminements à notre masque positif. 
 
 Données dispos : Aménagement cyclable de la Métropole de Lyon, Data Grand Lyon, 2011 MAJ journalière
@@ -59,7 +59,7 @@ __Géotraitement :  Aucuns__
 *Problèmes : Données de mauvaise qualité géographique, difficilement exploitables*
 ___
 
-## Les voies ferrées & terrains sncf
+### Les voies ferrées & terrains sncf
 Nous choisissons d’exclure ces parcelles des options de plantation. Il n’est pas possible de planter sur l’emprise des ballastes de la SNCF, qui ont une largeur de 2.6 m. Les terrains SNCF sont plus larges que les simples voies ferrées. Face aux normes propres à la SNCF et bien qu’il est techniquement possible de planter des arbres sur ces terrains, nous choisissons de les exclure. 
 Les voies sont représentées par des lignes. Dans la table attributaire il est possible de savoir combien de voies comportent une ligne.
  
@@ -71,7 +71,7 @@ Afin d’harmoniser et d’avoir des polygones sans trous, nous allons recréer 
 *Problèmes : Difficulté d’avoir un rendu correct sans reprise de géométrie*
 ___
 
-## Les voies de tramway
+### Les voies de tramway
 On ne plante pas d’arbre à cet endroit. Avec observation de l’orthophotographie, on remarque une occupation du sol d’une largeur de 7 m des voies de tramway. 
 
 Données dispos : Lignes de tramway du réseau Transports en Commun Lyonnais, Data Grand Lyon, 2019 ;  Orthophotographie de la Métropole de Lyon, Data Grand Lyon, 2018
@@ -81,7 +81,7 @@ __Géotraitement : Création d’une zone tampon de 3,5 m sur chaque voie de tra
 *Problèmes : Aucuns*
 ___
 
-## Le stationnement en surface
+### Le stationnement en surface
 L’intégralité des stationnement en surface représente un potentiel de plantation d’arbres. La réduction des capacité de stationnement est une piste intéressante pour verdir l’espace public.
 Ces espaces seront de fait inclus, comme les espaces piétons, à la couche de potentiel de plantation. 
 
@@ -92,7 +92,7 @@ __Géotraitement : Aucuns__
 *Problèmes : Données manquantes*
 ___
 
-## Le mobilier urbain
+### Le mobilier urbain
 Le site Data Grand Lyon offre des couches ponctuelles sur le mobilier urbain supérieur à 2 m². Comme les éléments présents ont des tailles et des emprises au sol difficilement retranscriptible dans un SIG, nous choisissons de ne pas les inclure à la couche d’impossibilité d’implantation. Cependant nous pensons représenter ces informations avec des pictogrammes signalant qu’il y a un élément présent à cet endroit qu’il faut prendre en compte. Dans ces éléments, nous incluons les parcs de stationnement Vélo’v. 
 
 Données dispos : Mobilier urbain de la Métropole de Lyon, Data Grand Lyon, 2020
@@ -104,7 +104,7 @@ __Géotraitement : Réaliser un pictogramme informant qu’un élément empêche
 
 ___
 
-## Les arbres d’alignement 
+### Les arbres d’alignement 
 On ne plante pas d’arbre à cet endroit.
 On prend en considération la canopée de la voirie pour planter un arbre : on ne plante pas d’arbre sous la canopée. 
 Tous les arbres ne sont pas intégrés à la couche EVA sur la canopé. Il s’agit alors de la compléter. 
@@ -115,10 +115,10 @@ __Géotraitement : Faire un tampon de 3m autour de la canopé et inclure aux esp
 
 *Problèmes : Aucuns*
 
-# Les espaces naturels
+## Les espaces naturels
 
 
-## Les arbres
+### Les arbres
 En se basant sur la charte de l’arbre, on prend en considération la canopée pour planter un nouvel arbre : on ne plante pas d’arbre sous la canopée.
 
 Données dispos : Canopé avec les données EVA 2015 (espaces végétaux artificialisés)
@@ -128,7 +128,7 @@ __Géotraitement : Faire un tampon de 3m autour de la canopé et inclure aux esp
 *Problèmes : La couche n’est que partiellement complète. Bien qu’elle soit exhaustive, on s’aperçoit en la comparant avec une orthophotographie que certains arbres ne sont pas pris en compte*
 ___
 
-## Les prairies et espaces dégagés 
+### Les prairies et espaces dégagés 
 Nous prenons le parti qu’un espace de prairie peut accueillir des arbres, sans contraintes apparentes. Ainsi, ils sont de fait inclus dans la couche des possibilités de plantation.
  
 Données dispos : Couche EVA
@@ -138,7 +138,7 @@ __Géotraitement : Aucuns__
 *Problèmes : Aucuns*
 
 
-# Les Terrains non aménagés (terrains vagues)
+## Les Terrains non aménagés (terrains vagues)
 Nous prenons le parti que les terrains non aménagés peuvent accueillir des arbres, sans contraintes apparentes. Ainsi, ils sont de fait inclus dans la couche des possibilités de plantation.
 
 Données dispos : Urban Atlas 2011, données où la variable ITEM est “Land without current use”
@@ -151,7 +151,8 @@ __Géotraitement : Aucuns__
 ***
 
 ***
-**Le territoire urbain de sous-sol est caractérisé par ces éléments :**
+
+# Le territoire urbain de **sous-sol** est caractérisé par ces éléments :
 
 
 
