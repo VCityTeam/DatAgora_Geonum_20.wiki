@@ -3,19 +3,19 @@
 
 **_L'espace libre en surface_**
 
-| Couche | Disponibilité | Data |
-|:-:|:-:|:-:|
-| Bâti | Licence IGN | BD TOPO |
-| Voirie automobile| Licence IGN | BD TOPO |
-| Transports en commun (tram)| Oui | [TCL](https://www.tcl.fr/se-deplacer/plan-interactif) |
-| Voies ferrées | Licence IGN | BD TOPO |
-| Pistes cyclables | Licence IGN | BD TOPO |
-| Voies piétonnes | Oui | [DataGrandLyon](https://data.grandlyon.com/jeux-de-donnees/chaussees-trottoirs-metropole-lyon/donnees) |
-| Réseau électrique hors-sol | Oui | DICT |
-| Mobilier urbain | Oui mais > 2m^2 | [DataGrandLyon](https://data.grandlyon.com/jeux-de-donnees/mobilier-urbain-metropole-lyon/info) |
-| Type de revêtement | Oui | Couche EVA 2009 |
-| Réseaux de télécommunication aériens| Oui | DICT |
-| Arbres existants | Uniquement arbres d'alignement | [DataGrandLyon](https://data.grandlyon.com/jeux-de-donnees/arbres-alignement-metropole-lyon/donnees) |
+| Couche | Disponibilité | Data | Intérêt |
+|:-:|:-:|:-:|:-:|
+| Bâti | Licence IGN | BD TOPO | Impossible de placer des arbres dessus
+| Voirie automobile| Licence IGN | BD TOPO | Impossible de placer des arbres dessus
+| Tramway| Open Source | [TCL](https://www.tcl.fr/se-deplacer/plan-interactif) | Impossible de placer des arbres dessus
+| Voies ferrées | Licence IGN | BD TOPO | Impossible de placer des arbres dessus
+| Travaux en perspective | Open Source | [DataGrandLyon](https://www.data.gouv.fr/fr/datasets/prevision-de-travaux-de-la-metropole-de-lyon/) | Prise en compte des aménagements futurs pour éviter de placer des arbres seulement pour une durée limitée
+| Arbres d'alignement | Open Source | [DataGrandLyon](https://data.grandlyon.com/jeux-de-donnees/arbres-alignement-metropole-lyon/donnees) | Inutile d'en placer de nouveau, à moins de vouloir une essence différente
+| Mobilier urbain | Open Source | [DataGrandLyon](https://data.grandlyon.com/jeux-de-donnees/mobilier-urbain-metropole-lyon/info) | Impossible de placer des arbres dessus
+| Entrées de parking | Open Source | [DataGrandLyon](https://www.data.gouv.fr/fr/datasets/parkings-de-la-metropole-de-lyon/) |Impossible de placer des arbres dessus
+| Entrées de métro | Open Source | [DataGrandLyon](https://geo.data.gouv.fr/fr/datasets/efbc4d3b6a9bf1ccd0c5607656672ac80a305e7e) | Impossible de placer des arbres dessus
+| Entrées de métro |  |  | Ne pas rajouter des arbres où il y en a déjà suffisamment
+
 
 
 
