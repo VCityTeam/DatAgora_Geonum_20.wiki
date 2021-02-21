@@ -17,9 +17,13 @@ A titre d'exemple, vous retrouvez ci-dessous la documentation d'ENEDIS. A gauche
 
 <img align="center" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/A4.JPG">
 
+Ici, la documentation de TCL. A gauche, l'image issue du PDF, à droite l'image vectorisée sur AutoCAD :
+
+<img align="center" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/A6.JPG">
+
 La multitude d'information sur ce plan de réseau est difficilement gérable. 
 
-Une grande partie des plans de réseaux qui nous ont été transmis ne sont pas vectorisables. De ce fait, nous ne pouvons récupérer les lignes des réseaux, à moins de décalquer celle-ci sur l'image raster, ce qui implique beaucoup de temps et une imprécision.
+De plus, une grande partie des plans de réseaux qui nous ont été transmis ne sont pas vectorisables. De ce fait, nous ne pouvons récupérer les lignes des réseaux, à moins de décalquer celle-ci sur l'image raster, ce qui implique beaucoup de temps et une imprécision.
 A titre d'exemple, vous retrouvez ci-dessous la documentation de SFR. A gauche, l'image issue du PDF, à droite l'image vectorisée sur AutoCAD :
 
 <img align="center" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/A5.JPG">
