@@ -40,6 +40,6 @@ Le quartier situé à l’est de la gare est un quartier mixte. Ancien quartier 
 
 Enfin, l’arrondissement comporte à son extrémité est le quartier de Montchat. Ce secteur, très résidentiel, est marqué par un habitat davantage disséminé et de moindre hauteur. La végétation est présente dans l’espace privé, dans les jardins et cœurs de parcelles. Le tissu urbain dans son ensemble semble plus lâche, même si les voies ne sont pas nécessairement plus larges.
 
-***
+
 
 Par l’exemple du 3ème arrondissement, le travail doit être applicable à l’ensemble de la métropole et peut être réalisé sur d’autres territoires disposant des données similaires à celles utilisées. 
