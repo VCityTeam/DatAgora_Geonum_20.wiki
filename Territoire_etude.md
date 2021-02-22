@@ -26,14 +26,14 @@ Plus à l’est se trouve le quartier de la Part-Dieu. Censé devenir le second 
 ***
 ***
 
-<img align="left" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/T1.png">
+<img align="left" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/T1.png" width ="500">
   
 Le quartier situé à l’est de la gare est un quartier mixte. Ancien quartier ouvrier, il présente des morphologies urbaines proches de celles d’un faubourg, mais également des traces d’emprises militaires, des grands ensembles ou encore des immeubles de bureaux. La présence d’espaces verts est marquée autour du fort Montluc, mais également ponctuellement dans le tissu urbain.
 
 ***
 ***
 
-<img align="right" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/T2.png">
+<img align="right" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/T2.png" width ="500">
 
 Enfin, l’arrondissement comporte à son extrémité est le quartier de Montchat. Ce secteur, très résidentiel, est marqué par un habitat davantage disséminé et de moindre hauteur. La végétation est présente dans l’espace privé, dans les jardins et cœurs de parcelles. Le tissu urbain dans son ensemble semble plus lâche, même si les voies ne sont pas nécessairement plus larges.
 
