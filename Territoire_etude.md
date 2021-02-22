@@ -27,6 +27,7 @@ Plus à l’est se trouve le quartier de la Part-Dieu. Censé devenir le second 
 ***
 ***
 ***
+***
 
 <img align="left" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/T1.png" width ="500">
   
