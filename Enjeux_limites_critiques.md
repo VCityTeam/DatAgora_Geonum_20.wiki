@@ -18,9 +18,12 @@ Enfin, notre travail aurait pu être enrichi grâce à la manne d'informations q
 
 ## Les dimensions et hypothèses du projet
 
-A l’origine du projet, nous avons été confrontés à notre manque de connaissances sur les facteurs décisionnels des plantations d’arbres. La prise en compte de toutes leurs dimensions nous a semblé dépasser le simple cadre géographique et spatial (santé de l’arbre, juridiction). De même, les pistes autour des éléments climatiques et de la réglementation n’ont pas ou peu été abordées dans ce sujet, par manque de données spatiales notamment. Nous avons donc dû faire des choix, comme celui de ne pas planter sur le bâti ou encore de traiter la problématique avec une approche 2D (rester en surface).
+A l’origine du projet, nous avons été confrontés à notre manque de connaissances sur les facteurs décisionnels des plantations d’arbres. La prise en compte de toutes leurs dimensions nous a semblé dépasser le simple cadre géographique et spatial (santé de l’arbre, juridiction). De même, les pistes autour des éléments climatiques et de la réglementation n’ont pas ou peu été abordées dans ce sujet, par manque de données spatiales notamment. 
+
+Nous avons donc dû faire des choix, comme celui de ne pas planter sur le bâti ou encore de traiter la problématique avec une approche 2D (rester en surface).
 Aussi, cette approche à petite échelle est-elle pertinente ? Aujourd’hui, les réflexions sur la localisation de plantation d’arbres se font lors de projets urbains, sur des zones plus réduites, pensées de manière paysagère, où les éléments techniques peuvent être davantage intégrés. 
-Est-il possible de s'affranchir des morphologies urbaines, des besoins concrets et concertés des usagers de la ville, lorsqu'il s'agit de dégager des zones potentielles de végétalisation ?
+
+**Est-il possible de s'affranchir des morphologies urbaines, des besoins concrets et concertés des usagers de la ville, lorsqu'il s'agit de dégager des zones potentielles de végétalisation ?**
 
 <br/>
 
