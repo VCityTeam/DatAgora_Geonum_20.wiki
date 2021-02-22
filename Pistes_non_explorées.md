@@ -23,6 +23,8 @@ Tout d'abord, il est possible de connaître les hauteurs des toits, et à traver
 
 Pour les façades, il s’agit d’un travail encore plus conséquent en identifiant les bâtiments à travers un outil StreetMap pour les identifier par la suite sur un outil SIG. Néanmoins une nouvelle solution peut être exploitée aujourd’hui, toutefois cette solution s’effectue à l’échelle d’un bâti. Avec le BIM il est possible aujourd’hui de modéliser la construction d’un bâtiment, en introduisant de la végétalisation au sein du modèle, il serait possible de savoir directement s’il est bénéfique et utile d’introniser de la végétalisation sur le bâti.
 
+<br/>
+
 ## L’exploitation d’outils permettant la modélisation des rayonnements sur la végétalisation (approche par télédétection)
  
 La télédétection permet d’avoir une autre approche des surfaces végétalisées. En effet, grâce à cet outil il est facile d'identifier les surfaces déjà végétalisées. Ensuite, l’étude du fonctionnement des surfaces terrestres implique de comprendre les mécanismes énergétiques et biophysiques qui affectent ces surfaces.  De par sa capacité d’observation synoptique à diverses échelles de temps et d’espace, la télédétection satellite et avion est un outil nécessaire et unique pour l’étude et le suivi des surfaces terrestres.
