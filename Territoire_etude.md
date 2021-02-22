@@ -24,15 +24,13 @@ La partie ouest, à proximité du Rhône, est à la fois un damier du XVIIIème 
 Plus à l’est se trouve le quartier de la Part-Dieu. Censé devenir le second centre-ville de Lyon dans les années 1960 à 1970, il a été conçu sur le principe de l’urbanisme de dalle. On retrouve ici les grands principes de séparation des flux automobiles et piétons. L’espace public est ainsi très marqué, bien que de nombreux travaux aient lieu depuis plusieurs années pour apaiser le quartier. L'implantation du bâti en retrait de la rue est aussi une caractéristique marquante. Cette morphologie urbaine semble davantage convenir à l’implantation d’arbres. L’urbanisme de dalle permet une plus grande dissémination des espaces arborés et les récents projets urbains du quartier montrent de fortes possibilités de plantation d’arbres sur l’espace public.
 
 ***
-***
-***
-***
-***
+
 
 <img align="left" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/T1.png" width ="500">
   
 Le quartier situé à l’est de la gare est un quartier mixte. Ancien quartier ouvrier, il présente des morphologies urbaines proches de celles d’un faubourg, mais également des traces d’emprises militaires, des grands ensembles ou encore des immeubles de bureaux. La présence d’espaces verts est marquée autour du fort Montluc, mais également ponctuellement dans le tissu urbain.
 
+***
 ***
 ***
 ***
