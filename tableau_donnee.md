@@ -14,7 +14,7 @@
 | Mobilier urbain | Open Source | [DataGrandLyon](https://data.grandlyon.com/jeux-de-donnees/mobilier-urbain-metropole-lyon/info) | Impossible de placer des arbres dessus
 | Entrées de parking | Open Source | [DataGrandLyon](https://www.data.gouv.fr/fr/datasets/parkings-de-la-metropole-de-lyon/) |Impossible de placer des arbres dessus
 | Entrées de métro | Open Source | [DataGrandLyon](https://geo.data.gouv.fr/fr/datasets/efbc4d3b6a9bf1ccd0c5607656672ac80a305e7e) | Impossible de placer des arbres dessus
-| Entrées de métro |  |  | Ne pas rajouter des arbres où il y en a déjà suffisamment
+| Entrées de métro | Open Source | [DataGrandLyon](https://data.grandlyon.com/jeux-de-donnees/entrees-sorties-stations-metro-reseau-transports-commun-lyonnais/donnees) | Ne pas rajouter des arbres où il y en a déjà suffisamment
 
 
 
