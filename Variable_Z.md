@@ -26,6 +26,7 @@ Puis nous exportons au format CSV la table attributaire.
 <img align="center" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/Z5.png">
 
 ## Le traitement de la jointure
+
 Nous ouvrons le résultat de la jointure dans un tableur.
 Dans un premier temps, en observant la donnée, nous notons quelques corrections à apporter :
 * Certaines rues n’ont pas de largeur définie. Celles-ci doivent donc être notées en “donnée manquante”. Pour conserver le format numérique de la cellule, nous optons pour une valeur négative de “-10”. Les résultats négatifs seront donc des “données manquantes”
@@ -46,6 +47,9 @@ Puis, avec la fonction “MOYENNE.SI”, nous allons chercher la moyenne des hau
 Enfin, nous pouvons calculer le rapport entre la largeur de la rue et sa hauteur réglementaire dans une nouvelle colonne. 
 
 <img align="center" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/Z9.png">
+
+<br/>
+<br/>
 
 
 
