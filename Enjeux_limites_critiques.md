@@ -31,15 +31,23 @@ Aussi, cette approche à petite échelle est-elle pertinente ? Aujourd’hui, le
 
 Concernant la zone d’étude, nous avons été surpris par le choix de la Part-Dieu, car le quartier est en pleine évolution, change de semaine en semaine. Les données collectées ne sont plus en phase avec ce qu’est aujourd’hui et ce que sera demain le quartier. Les espaces disponibles sur le masque le seront-ils dans quelques années ? Nous avons peu de visibilité sur la faisabilité réelle de nos propositions.
 
-Limites techniques
+<br/>
+
+## Limites techniques
 
 La dimension temporelle de la donnée : au début, nous n’avions pas connaissance des flux WFS/WMS du DataGrandLyon, de ce fait, nous étions confrontés au problème de l’évolution de la donnée dans le temps, ce qui nous obligeait à mettre à jour nos géotraitements, et nous a fait perdre du temps. 
+
 Aussi, nous avons été confrontés à la difficulté de croiser notre approche méthodologique (liée à la réponse aux problématiques) avec notre approche technique (comment aboutir à une réponse avec les données dont nous disposons). Ces deux approches demandent d’être en permanence comparées pour que nos géotraitements soient en lien avec le sujet et que notre mode de réponse soit réalisable avec la donnée. 
 
-Limites d’interprétation
+<br/>
+
+## Limites d’interprétation
 
 Notre masque final pose la question des espaces privés. Ils représentent une grande partie de ce dernier et c’est un domaine de la ville sur lequel la Métropole ne dispose que de peu de moyens pour agir sur ces espaces.
+
+<br/>
+
 Aussi, le contexte actuel de crise sanitaire ne nous a pas permis de confronter les résultats au terrain. 
 
 
-Ce projet nous a permis de travailler sur une problématique actuelle, suscitant un fort intérêt de notre part. C’est également un projet pluridisciplinaire, qui nous a beaucoup appris, notamment les enjeux de la donnée. Nous avons pu prendre en main un nouvel outil, Github.
+Enfin, ce projet nous a permis de travailler sur une problématique actuelle, suscitant un fort intérêt de notre part. C’est également un projet pluridisciplinaire, qui nous a beaucoup appris, notamment autour des enjeux de la donnée et nous avons pu prendre en main un nouvel outil, Github.
