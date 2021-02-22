@@ -30,11 +30,11 @@ Plus à l’est se trouve le quartier de la Part-Dieu. Censé devenir le second 
   
 Le quartier situé à l’est de la gare est un quartier mixte. Ancien quartier ouvrier, il présente des morphologies urbaines proches de celles d’un faubourg, mais également des traces d’emprises militaires, des grands ensembles ou encore des immeubles de bureaux. La présence d’espaces verts est marquée autour du fort Montluc, mais également ponctuellement dans le tissu urbain.
 
-***
-***
-***
-***
-***
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
 
 <img align="right" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/T2.png" width ="500">
 
