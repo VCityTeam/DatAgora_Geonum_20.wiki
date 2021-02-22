@@ -15,9 +15,9 @@ Enfin, les réponses des exploitants de réseaux sont envoyées au format PDF. I
 
 ## L’exploitation des bâtis : façades, toits 
 
-L’espace urbain est un espace congestionné, avec le phénomène de métropolisation, l’espace libre au sein des villes se fait de plus en plus rare. En repensant l’espace, de nouvelles villes réfléchissent à exploiter le bâti avec d’autres fonctions que celles purement résidentielles. Aujourd’hui les toits et les façades permettent de pouvoir végétaliser le bâti. Dans le futur, de plus en plus de bâtis seront exploités pour végétaliser les villes. Pour exploiter cela au travers des données et un logiciel SIG il existe des solutions : 
-
 <img align="left" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/milan.png">
+
+L’espace urbain est un espace congestionné, avec le phénomène de métropolisation, l’espace libre au sein des villes se fait de plus en plus rare. En repensant l’espace, de nouvelles villes réfléchissent à exploiter le bâti avec d’autres fonctions que celles purement résidentielles. Aujourd’hui les toits et les façades permettent de pouvoir végétaliser le bâti. Dans le futur, de plus en plus de bâtis seront exploités pour végétaliser les villes. Pour exploiter cela au travers des données et un logiciel SIG il existe des solutions, comme cet exemple d'immeuble végétalisé à Milan.
 
 Tout d'abord, il est possible de connaître les hauteurs des toits, et à travers un travail de recherche à l’aide d'orthophotographies, il est possible d’identifier les toits permettant une bonne exploitation. Cette méthode est plutôt longue car elle nécessite un travail de recherche se faisant de bâti en bâti. 
 
