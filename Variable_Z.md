@@ -66,6 +66,8 @@ Nous pouvons observer les rues les plus resserrées, où l’horizon est peu dé
 
 <img align="center" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/Z11.png">
 
+<br/>
+
 Toutefois, cette approche présente quelques limites. En effet, peu d’études sur ce rapport existent et il a été difficile pour nous de créer une discrétisation pertinente. Aussi, elle ne prend pas en compte l’exposition et la durée d’ensoleillement. Un axe Nord-Sud peut être plus ensoleillé qu’un axe Est-Ouest si l’arbre est positionné au Sud de la voirie et donc caché du soleil par les bâtiments. Cependant, elle offre une perception de la densité intéressante pour l’objectif de notre étude. 
 
 
