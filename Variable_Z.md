@@ -9,6 +9,7 @@ Importer les deux couches sur QGIS
 
 <img align="center" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/Z1.png">
 
+<br/>
 
 Faire une intersection des deux couches avec celle de la commune pour n’avoir que la zone souhaitée, puis renommer les couches pour qu’elles soient reconnaissables.
 
@@ -51,6 +52,15 @@ Enfin, nous pouvons calculer le rapport entre la largeur de la rue et sa hauteur
 <br/>
 <br/>
 
+## La représentation graphique
+
+<img align="right" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/Z10.png">
+
+Suite à cela, nous importons sur QGIS la nouvelle table et nous créons une jointure attributaire, sur le champ des identifiants de tronçons. 
+
+Pour discrétiser les résultats, nous admettons donc que les valeurs négatives sont les données manquantes.  Pour les valeurs inférieures à 2, nous estimons qu’il sera difficile pour un arbre d'avoir suffisamment d’espace et de luminosité pour croître. Entre 2 et 3, la rue présente des dispositions plutôt favorables pour accueillir une arbre, favorable entre 3 et 5 et très favorable au delà. Nous obtenons la carte ci-dessous :
+
+Nous pouvons observer les rues les plus resserrées, où l’horizon est peu dégagé, via cette carte. On distingue les 4 différentes morphologies de quartiers, entre le damier dense, le quartier 1960 - 1970 plus lâche, le faubourg plus resserré et le quartier pavillonnaire plus lâche. Cette carte permet, rapidement, de voir quel secteur peut être le plus favorable, le plus facile, pour planter un arbre. 
 
 
 
