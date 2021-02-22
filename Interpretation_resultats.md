@@ -1,0 +1,25 @@
+Au début du projet, nous pensions que le résultat, à savoir l’espace disponible à la plantation d’arbres, serait faible, avec très peu d’espaces disponibles. Au final, cette hypothèse s’avère fausse puisque nous disposons d’un masque d’une surface de ….m2 disponibles pour végétaliser ! Voici nos constats :
+
+Beaucoup d’espaces disponibles sur les parkings 
+
+<img align="center" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/">
+
+Beaucoup d’espaces privés (notamment jardins et cour intérieur)
+
+[photo]
+
+Beaucoup d’espaces bétonnés, ce qui nécessite des travaux conséquents pour y restaurer la terre et y implanter des arbres
+
+[photo]
+
+Beaucoup de place sur les trottoirs, mais nécessité de laisser de l’espace pour les piétons
+
+[photo]
+
+Certaines parties du masque ne sont en réalité pas disponibles car de nouveaux bâtis, entrepôts, ou autres constructions ont vu le jour récemment
+
+[photo]
+
+Possibilité de densifier les espaces déjà végétalisés à condition de respecter les préconisations de plantation d’arbres issues de la Charte de l’arbre
+
+[photo]
