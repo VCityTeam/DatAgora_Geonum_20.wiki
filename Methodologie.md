@@ -192,7 +192,7 @@ __Géotraitement : Extraire les données DICT sur AutoCad, importer sous QGIS__
 
 ### L’assainissement 
 
-Données dispos : Couche ASSCANAP
+Données dispos : Couche ASSCANAP, Eau du Grand Lyon
 
 __Géotraitement : Création d’une zone tampon égale à la largeur de la canalisation__
 
