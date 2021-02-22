@@ -16,6 +16,7 @@ La partie ouest, à proximité du Rhône, est à la fois un damier du XVIIIème 
 
 <br/>
 <br/>
+<br/>
 
 
 <img align="right" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/partdieu3.png">
