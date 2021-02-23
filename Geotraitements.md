@@ -4,7 +4,7 @@
 
 ### Couche voirie automobile
 
-[[https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/voirie.png|alt=voirie]]
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image37.png">
 
 **Création d’un buffer en fonction de la largeur pour obtenir une couche polygone et non linéaire**
 
