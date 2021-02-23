@@ -43,7 +43,7 @@ IV. Résultats
 
    1. [Interprétation](Interpretation_resultats)
    
-   1. [Ouverture](Ouverture)
+   1. Ouverture
 
        1. [Enjeux, limites, critiques](Enjeux_limites_critiques)
        1. [Inclure la variable Z](Variable_Z)
