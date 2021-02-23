@@ -180,3 +180,8 @@ Création d’un buffer équivalent à 1 voie (3m de large)
 Différence entre le buffer et la couche polygones des routes de 2 voies
 
 <img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image1.png">
+
+Obtention d’une couche de plantation potentielle, si on décide de réduire la route à 1 voie
+
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image23.png">
+
