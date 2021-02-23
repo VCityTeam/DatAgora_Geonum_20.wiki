@@ -17,7 +17,7 @@ Nous détaillons ici pour chaque élément de l’espace urbain les données dis
 Le bâti est une composante importante de l’espace urbain, nous avons choisi de ne pas l’exploiter au cours de ce projet pour éventuellement planter des arbres sur les toits et les façades. Toutefois, comme l’espace urbain se fait de plus en plus riche, selon nous c’est une perspective intéressante à étudier dans le futur afin d’implanter plus de verdure dans nos villes. 
 Pour constituer notre masque final, nous allons donc choisir de l’extraire des possibilités de plantation. 
 
-Données dispos : IGN, BD Topo 69, 2019
+Données disponibles : IGN, BD Topo 69, 2019
 
 __Géotraitement : insertion de la couche__
 
@@ -32,7 +32,7 @@ Pour la voirie, l’accès à une donnée précise spatiale des voies est diffic
 Notre idée initiale était de prendre en compte la largeur du cheminement piéton et sa fréquentation pour déterminer si une plantation d’arbre est possible. Nous pensons qu’il n’est pas possible d’ajouter un arbre sur les trottoirs inférieur à 2m de large (hypothèse que l’on donne). Aussi, nous pensons que la fréquentation d’une rue par les piétons détermine les possibilités d’implantation d’un arbre.
 Nous sommes cependant confrontés au problème du manque de données géographiques sur ces espaces. En effet, nous n’avons pas trouvé de couches qui délimite précisément leur implantation. Il n’existe pas de données quantifiant les flux d’individus par rue. Dans le cadre de cette étude où nous cherchons à obtenir un potentiel étendu des plantations d’arbre, nous décidons donc d’inclure l’ensemble de ces espaces en possibilité de plantation. 
 
-Données dispos : Aucune
+Données disponibles : Aucune
 
 __Géotraitement : Ces espaces sont inclus dans la couche positive de plantation d’arbres__
 
@@ -42,7 +42,7 @@ ____
 ### Les voies de circulation auto
 Nous ne disposons pas d’une couche polygonale de la voirie mais d’une couche linéaire. Nous décidons d’étudier la plantation d’arbres en réduisant au maximum le nombre de voies de circulation. Pour les rues à 2 voies de circulation, nous avons pris le parti de réduire leur nombre à 1. Pour les voies de plus de 2 voies, nous avons ramené leur nombre à 2. 
 
-Données dispos : Couche PVO Chaussée Trottoirs,Data Grand Lyon, 2016 MAJ journalière
+Données disponibles : Couche PVO Chaussée Trottoirs,Data Grand Lyon, 2016 MAJ journalière
 
 __Géotraitement (raster) : Création d’une zone tampon autour de la ligne en fonction de la largeur de la voie indiquée, pour représenter la voirie existante. Création d’une autre zone tampon définie sur la largeur de voirie réduite. Différence entre ces deux zones. Cette différence est le potentiel de plantation d’arbres__
 
@@ -52,7 +52,7 @@ ___
 ### Les voies de circulation vélo
 Notre idée initiale était de ne pas inclure ces espaces dans les potentiels de plantation. Or, la donnée relative aux voies cyclables est linéaire et renseigne simplement les rues concernées par ce type de voies. Du fait de l’absence d’information spatiale précise, nous n’incluons pas ces cheminements à notre masque positif. 
 
-Données dispos : Aménagement cyclable de la Métropole de Lyon, Data Grand Lyon, 2011 MAJ journalière
+Données disponibles : Aménagement cyclable de la Métropole de Lyon, Data Grand Lyon, 2011 MAJ journalière
 
 __Géotraitement :  Aucuns__
 
@@ -63,7 +63,7 @@ ___
 Nous choisissons d’exclure ces parcelles des options de plantation. Il n’est pas possible de planter sur l’emprise des ballastes de la SNCF, qui ont une largeur de 2.6 m. Les terrains SNCF sont plus larges que les simples voies ferrées. Face aux normes propres à la SNCF et bien qu’il est techniquement possible de planter des arbres sur ces terrains, nous choisissons de les exclure. 
 Les voies sont représentées par des lignes. Dans la table attributaire il est possible de savoir combien de voies comportent une ligne.
  
-Données dispos : IGN, BD Topo, 2018 ; Orthophotographie de la Métropole de Lyon, Data Grand Lyon, 2018
+Données disponibles : IGN, BD Topo, 2018 ; Orthophotographie de la Métropole de Lyon, Data Grand Lyon, 2018
 
 __Géotraitement : Inclure les voies aux espaces de plantation impossible : création d’un buffer autour de chaque de voie de 2,6m pour respecter la législation. 
 Afin d’harmoniser et d’avoir des polygones sans trous, nous allons recréer les polygones par dessus les différentes zones tampons.__
@@ -74,7 +74,7 @@ ___
 ### Les voies de tramway
 On ne plante pas d’arbre à cet endroit. Avec observation de l’orthophotographie, on remarque une occupation du sol d’une largeur de 7 m des voies de tramway. 
 
-Données dispos : Lignes de tramway du réseau Transports en Commun Lyonnais, Data Grand Lyon, 2019 ;  Orthophotographie de la Métropole de Lyon, Data Grand Lyon, 2018
+Données disponibles : Lignes de tramway du réseau Transports en Commun Lyonnais, Data Grand Lyon, 2019 ;  Orthophotographie de la Métropole de Lyon, Data Grand Lyon, 2018
 
 __Géotraitement : Création d’une zone tampon de 3,5 m sur chaque voie de tramway. Inclure les voies aux espaces de plantation impossible__
 
@@ -85,7 +85,7 @@ ___
 L’intégralité des stationnement en surface représente un potentiel de plantation d’arbres. La réduction des capacité de stationnement est une piste intéressante pour verdir l’espace public.
 Ces espaces seront de fait inclus, comme les espaces piétons, à la couche de potentiel de plantation. 
 
-Données dispos : Aucunes
+Données disponibles : Aucunes
 
 __Géotraitement : Aucuns__
 
@@ -95,7 +95,7 @@ ___
 ### Le mobilier urbain
 Le site Data Grand Lyon offre des couches ponctuelles sur le mobilier urbain supérieur à 2 m². Comme les éléments présents ont des tailles et des emprises au sol difficilement retranscriptible dans un SIG, nous choisissons de ne pas les inclure à la couche d’impossibilité d’implantation. Cependant nous pensons représenter ces informations avec des pictogrammes signalant qu’il y a un élément présent à cet endroit qu’il faut prendre en compte. Dans ces éléments, nous incluons les parcs de stationnement Vélo’v. 
 
-Données dispos : Mobilier urbain de la Métropole de Lyon, Data Grand Lyon, 2020
+Données disponibles : Mobilier urbain de la Métropole de Lyon, Data Grand Lyon, 2020
 Stations Vélo'v de la Métropole de Lyon, Data Grand Lyon, 2011 MAJ journalière
 
 __Géotraitement : Réaliser un pictogramme informant qu’un élément empêche la plantation d’arbre__
@@ -109,7 +109,7 @@ On ne plante pas d’arbre à cet endroit.
 On prend en considération la canopée de la voirie pour planter un arbre : on ne plante pas d’arbre sous la canopée. 
 Tous les arbres ne sont pas intégrés à la couche EVA sur la canopé. Il s’agit alors de la compléter. 
 
-Données dispos : Arbres d'alignement de la Métropole de Lyon, Data Grand Lyon, 2011 MAJ mensuelles
+Données disponibles : Arbres d'alignement de la Métropole de Lyon, Data Grand Lyon, 2011 MAJ mensuelles
 
 __Géotraitement : Faire un tampon de 3m autour de la canopé et inclure aux espaces de plantation impossible__
 
@@ -121,7 +121,7 @@ __Géotraitement : Faire un tampon de 3m autour de la canopé et inclure aux esp
 ### Les arbres
 En se basant sur la charte de l’arbre, on prend en considération la canopée pour planter un nouvel arbre : on ne plante pas d’arbre sous la canopée.
 
-Données dispos : Canopé avec les données EVA 2015 (espaces végétaux artificialisés)
+Données disponibles : Canopé avec les données EVA 2015 (espaces végétaux artificialisés)
 
 __Géotraitement : Faire un tampon de 3m autour de la canopé et inclure aux espaces de plantation impossible__
 
@@ -131,7 +131,7 @@ ___
 ### Les prairies et espaces dégagés 
 Nous prenons le parti qu’un espace de prairie peut accueillir des arbres, sans contraintes apparentes. Ainsi, ils sont de fait inclus dans la couche des possibilités de plantation.
  
-Données dispos : Couche EVA
+Données disponibles : Couche EVA
 
 __Géotraitement : Aucuns__
 
@@ -141,7 +141,7 @@ __Géotraitement : Aucuns__
 ## Les Terrains non aménagés (terrains vagues)
 Nous prenons le parti que les terrains non aménagés peuvent accueillir des arbres, sans contraintes apparentes. Ainsi, ils sont de fait inclus dans la couche des possibilités de plantation.
 
-Données dispos : Urban Atlas 2011, données où la variable ITEM est “Land without current use”
+Données disponibles : Urban Atlas 2011, données où la variable ITEM est “Land without current use”
 
 __Géotraitement : Aucuns__
 
@@ -156,7 +156,7 @@ __Géotraitement : Aucuns__
 ## Les réseaux de transport
 Ce réseau est présent dans la couche des chaussées et est donc de fait exclu des potentiels de plantation.
 
-Données dispos : Couche PVO Chaussée Trottoirs, Data Grand Lyon, 2016 MAJ journalière
+Données disponibles : Couche PVO Chaussée Trottoirs, Data Grand Lyon, 2016 MAJ journalière
 
 __Géotraitement : Aucuns__
 
@@ -164,7 +164,7 @@ __Géotraitement : Aucuns__
 
 ### Les parkings souterrains
 
-Données dispos : Accès des parkings Lyon Parc Auto de la Métropole de Lyon, Data Grand Lyon, 2019
+Données disponibles : Accès des parkings Lyon Parc Auto de la Métropole de Lyon, Data Grand Lyon, 2019
 
 __Géotraitement : Réaliser un pictogramme informant qu’un élément empêche la plantation d’arbre__
 
@@ -173,7 +173,7 @@ __Géotraitement : Réaliser un pictogramme informant qu’un élément empêche
 ### Le métro
 Pour le métro, nous prenons le parti de ne pas planter d’arbre sur le passage du tunnel. Bien que leur profondeur varie sur le parcour, nous n’avons pas cette information.La largeur des ballastes étant de 2,9 m sur le réseau, nous optons pour une zone  tampon de 7 m autour du tracé du tunnel.
 
-Données dispos : Lignes de métro et funiculaire du réseau Transports en Commun Lyonnais, Data Grand Lyon, 2019
+Données disponibles : Lignes de métro et funiculaire du réseau Transports en Commun Lyonnais, Data Grand Lyon, 2019
 Entrées/sorties des stations de Métro du réseau Transports en Commun Lyonnais, 2015
 
 __Géotraitement : Création d’une zone tampon de 7 m autour du tracé à exclure des potentiels de plantation d’arbre__
@@ -184,7 +184,7 @@ __Géotraitement : Création d’une zone tampon de 7 m autour du tracé à excl
 
 ### Les conduites d'eau
 
-Données dispos : DICT
+Données disponibles : DICT
 
 __Géotraitement : Extraire les données DICT sur AutoCad, importer sous QGIS__
 
@@ -192,7 +192,7 @@ __Géotraitement : Extraire les données DICT sur AutoCad, importer sous QGIS__
 
 ### L’assainissement 
 
-Données dispos : Couche ASSCANAP, Eau du Grand Lyon
+Données disponibles : Couche ASSCANAP, Eau du Grand Lyon
 
 __Géotraitement : Création d’une zone tampon égale à la largeur de la canalisation__
 
@@ -202,7 +202,7 @@ __Géotraitement : Création d’une zone tampon égale à la largeur de la cana
 
 ### Le téléphone
 
-Données dispos : DICT
+Données disponibles : DICT
 
 __Géotraitement : Extraire les données DICT sur AutoCad, importer sous QGIS__
 
@@ -210,7 +210,7 @@ __Géotraitement : Extraire les données DICT sur AutoCad, importer sous QGIS__
 
 ### La fibre optique
 
-Données dispos : DICT
+Données disponibles : DICT
 
 __Géotraitement : Extraire les données DICT sur AutoCad, importer sous QGIS__
 
@@ -218,7 +218,7 @@ __Géotraitement : Extraire les données DICT sur AutoCad, importer sous QGIS__
 
 ## Les réseaux d’énergie
 
-Données dispos : DICT
+Données disponibles : DICT
 
 __Géotraitement : Extraire les données DICT sur AutoCad, importer sous QGIS__
 
@@ -226,7 +226,7 @@ __Géotraitement : Extraire les données DICT sur AutoCad, importer sous QGIS__
 
 ### L'électricité
 
-Données dispos : DICT
+Données disponibles : DICT
 
 __Géotraitement : Extraire les données DICT sur AutoCad, importer sous QGIS__
 
@@ -234,7 +234,7 @@ __Géotraitement : Extraire les données DICT sur AutoCad, importer sous QGIS__
 
 ### Le gaz
 
-Données dispos : DICT
+Données disponibles : DICT
 
 __Géotraitement : Extraire les données DICT sur AutoCad, importer sous QGIS__
 
