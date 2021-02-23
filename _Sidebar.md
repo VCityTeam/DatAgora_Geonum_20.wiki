@@ -19,7 +19,7 @@
        
        
        
-II. [Constitution et caractérisation de notre base de données](Base_donnee)
+II. Constitution et caractérisation de notre base de données
 
    1. [Récupération des données](Recuperation_donnee)
    
@@ -30,7 +30,7 @@ II. [Constitution et caractérisation de notre base de données](Base_donnee)
    2. [Mise en place d’une méthodologie](Methodologie)
    
    
-III. [Mise en place de l’outil SIG](SIG)
+III. Mise en place de l’outil SIG
 
    1. [Ajout des couches et pré-traitement](Pre_traitement_donnee)
    
@@ -39,7 +39,7 @@ III. [Mise en place de l’outil SIG](SIG)
    1. [Couche finale](Couche_finale)
    
    
-IV. [Résultats](Resultats) 
+IV. Résultats
 
    1. [Interprétation](Interpretation_resultats)
    
