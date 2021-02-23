@@ -32,7 +32,7 @@
 
 | Couche | Disponibilité | Data | Intérêt
 |:-:|:-:|:-:|:-:|
-| Limites espaces public/privé | Open Source | Cadastre Lyon | Possibilité d'implanter des arbres dans le domaine public mais nécessité d'accord pour le privé
+| Limites espaces public/privé | Open Source | [Cadastre.gouv](https://www.data.gouv.fr/fr/datasets/sections-cadastrales-de-la-metropole-de-lyon/) | Possibilité d'implanter des arbres dans le domaine public mais nécessité d'accord pour le privé
 
 **_Général_**
 
