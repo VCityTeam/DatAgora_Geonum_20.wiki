@@ -1,7 +1,7 @@
 ### Bienvenue dans le Wiki du projet DatAgora des étudiants du Master Géonum !
 
 
-# Ces pages sont temporaires et seront par la suite ajoutée au site du projet [DatAgora](https://github.com/VCityTeam/DatAgora/wiki/DatAgora-principle). #
+_ Ces pages sont temporaires et seront par la suite ajoutée au site du projet [DatAgora](https://github.com/VCityTeam/DatAgora/wiki/DatAgora-principle). _
 
 
 
