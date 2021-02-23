@@ -14,6 +14,11 @@ Chaque couche est découpée par rapport au 3e arrondissement de Lyon
 
 ## 3. Sélection des entités par couche où il est impossible de planter
 
-* Couche EVA Naturel
+Couche EVA Naturel
 
 <img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image35.png">
+
+Exclusion des strates herbacées (possibilité de planter des arbres dans ces espaces) :
+
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image17.png">
+
