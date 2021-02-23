@@ -1,7 +1,7 @@
 ### Bienvenue dans le Wiki du projet DatAgora des étudiants du Master Géonum !
 
 
-<b> Ces pages sont temporaires et seront par la suite ajoutée au site du projet [DatAgora](https://github.com/VCityTeam/DatAgora/wiki/DatAgora-principle). <b>
+<b> Ces pages sont temporaires et seront par la suite ajoutées au site du projet [DatAgora](https://github.com/VCityTeam/DatAgora/wiki/DatAgora-principle). <b>
 
 
 Ce Wiki est le fruit d'une collaboration entre d'une part, 4 étudiants du Master Géographies Numériques, et d'autre part, les membres du projet DatAgora.
