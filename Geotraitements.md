@@ -82,7 +82,7 @@ Nous avons répété ces étapes avec les couches suivantes :
 **Outil “Regrouper”**
 
 <img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image31.png">
-<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image24.png">
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image5.png">
 
 ## 3. Masque positif
 
@@ -90,5 +90,31 @@ Nous avons répété ces étapes avec les couches suivantes :
 
 Duplication de la couche ARRONDISSEMENT pour avoir les limites précises
 Outil “Différence” avec le masque négatif
+
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image24.png">
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image41.png">
+
+**Passage d’une seule entité multipolygones à plusieurs entités pour la couche MASQUE POSITIF :**
+
+Outil “De morceaux multiples à morceaux uniques”
+
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image34.png">
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image26.png">
+
+**Suppression manuelle du Rhône, compris dans l’arrondissement mais ne faisant pas partie du masque négatif**
+
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image40.png">
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image36.png">
+
+**Suppression des entités négligeables :**
+
+Ajout d’un champ calculant la surface
+
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image15.png">
+
+Sélection en fonction de la surface, ici suppression des entités inférieures à 9m^2
+
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image22.png">
+
 
 
