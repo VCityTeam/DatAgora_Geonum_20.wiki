@@ -151,18 +151,32 @@ Certains espaces libres ont cependant des contraintes ponctuelles qu’il est im
 
 **Transformation des routes avec plus de 2 voies en routes de 2 voies pour laisser la place aux arbres**
 
-Sélection des routes de plus de 2 voies pour créer une couche 
+**Sélection des routes de plus de 2 voies pour créer une couche **
 
 <img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image30.png">
 
-Création d’un buffer équivalent à 2 voies (6m de large)
+**Création d’un buffer équivalent à 2 voies (6m de large)**
 
 <img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image11.png">
 
-Différence entre le buffer et la couche polygones des routes de 3 voies ou plus
+**Différence entre le buffer et la couche polygones des routes de 3 voies ou plus**
 
 <img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image11.png">
 
+**Obtention d’une couche de plantation potentielle, si on décide de réduire la route à 2 voies**
 
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image19.png">
 
+**Transformation des routes de 2 voies en routes d’une voie pour laisser la place aux arbres**
 
+Sélection des routes de 2 voies pour créer une couche 
+
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image10.png">
+
+Création d’un buffer équivalent à 1 voie (3m de large)
+
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image42.png">
+
+Différence entre le buffer et la couche polygones des routes de 2 voies
+
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image1.png">
