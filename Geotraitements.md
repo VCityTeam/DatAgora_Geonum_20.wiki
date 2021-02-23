@@ -116,5 +116,53 @@ Sélection en fonction de la surface, ici suppression des entités inférieures 
 
 <img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image22.png">
 
+Limites : Certaines entités en longueur font plus de 9m^2 mais ne peuvent pas accueillir de nouveaux arbres
+
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image29.png">
+
+***
+
+## 4. Différence privé/public
+
+Découpage du masque positif sur les parcelles privées du cadastre
+Différence entre le masque positif et les parcelles privées du cadastre
+
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image2.png">
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image32.png">
+
+
+***
+
+## 5. Points d'attention
+
+Certains espaces libres ont cependant des contraintes ponctuelles qu’il est impossible de représenter sur le masque. Nous avons ainsi créé une couche de points d’attention composée des éléments suivants :
+
+- Stations de vélos en libre-service
+- Entrées de parking
+- Entrées de métro
+- Mobilier urbain de plus de 2m^2
+
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image33.png">
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image38.png">
+
+***
+
+## 6. Ouverture : Réduction du nombre de voies automobiles
+
+**Transformation des routes avec plus de 2 voies en routes de 2 voies pour laisser la place aux arbres**
+
+Sélection des routes de plus de 2 voies pour créer une couche 
+
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image30.png">
+
+Création d’un buffer équivalent à 2 voies (6m de large)
+
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image11.png">
+
+Différence entre le buffer et la couche polygones des routes de 3 voies ou plus
+
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image11.png">
+
+
 
 
