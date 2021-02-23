@@ -8,7 +8,7 @@ Ce Wiki est le fruit d'une collaboration entre d'une part, 4 étudiants du Maste
 
 Cette collaboration s'inscrit dans le cadre d'un cours de M1 en Gestion de Projet, encadré par Anne Laverty. 
 
-Gilles Gesquière, référant du projet DatAgora à l'Université Lyon 2, est notre commanditaire sur ce projet de groupe.
+Gilles Gesquière, référant du projet DatAgora à l'Université de Lyon, est notre commanditaire sur ce projet de groupe.
 
 Le résultat de cette collaboration sera apprécié par Anne Laverty, Gilles Gesquière et notre responsable de Master, Thierry Joliveau.
 
