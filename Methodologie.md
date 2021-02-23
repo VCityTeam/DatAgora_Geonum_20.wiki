@@ -240,6 +240,20 @@ __Géotraitement : Extraire les données DICT sur AutoCad, importer sous QGIS__
 
 *Problèmes : La donnée n’est pas en format shape et demande à être retravaillée. Certaines données ne sont pas en format vecteur. La tâche est très lourde, les fichiers sont sur de petites emprise et réaliser ce travail à l’échelle d’un arrondissement demande une charge de travail trop importante*
 
+***
 
+# La règlementation
+
+## Les espaces publics et privés
+
+Dans le cadre de notre étude, il est intéressant de montrer les possibilités d’action des acteurs publics. Ainsi, nous cherchons à différencier le résultat final entre les espaces publics et les espaces privés. 
+
+Données disponibles : Cadastre, cadastre.gouv, 2020
+
+__Géotraitements : Intersection entre la couche de résultat et celle-ci en fonction des types d’espaces__
+
+*Problèmes : Aucuns*
+
+D’autres éléments de réglementation peuvent être intégrés dans un SIG en fonction des objectifs de l’étude et des données disponibles.
 
 
