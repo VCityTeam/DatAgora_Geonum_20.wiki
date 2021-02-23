@@ -24,5 +24,5 @@ Exclusion des strates herbacées (possibilité de planter des arbres dans ces es
 
 Séparation en deux couches :
 
-<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image17.png">
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image44.png">
 
