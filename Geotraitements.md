@@ -24,62 +24,27 @@
 <img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image16.png">
 
 
-___
+### Couche voies ferrées 
 
+**Application d’un buffer autour des lignes**
 
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image39.png">
 
-## 3. Création d’un masque en regroupant les couches où il est impossible de planter des arbres
+**Ajustement manuel de la liaison entre la couche des équipements de transport (BD TOPO) et le buffer autour des lignes de voies ferrées**
 
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image20.png">
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image3.png">
 
-### GEO_1 = BATI + EVA (version finale)
+**Union des deux couches**
 
-[[https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/GEO_1.png|alt=GEO_1]]
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image9.png">
 
+### Métro
 
-___
+**Application d’un buffer de 7m autour des lignes de métro**
 
-
-
-### Réparation des géométries
-
-#### Vérification de géométries
-
-[[https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/validite.png|alt=validite]]
-
-
-
-#### Création d'un identifiant unique par entité
-
-[[https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/identifiant_unique.png|alt=identifiant_unique]]
-
-
-
-#### De morceaux multiples à morceaux uniques
-
-[[https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/morceaux_uniques.png|alt=morceaux_uniques]]
-
-
-
-#### Attribuer des géométries aux nouvelles entités de la couche "Géométries simples"
-
-[[https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/geometries_simples.png|alt=geometries_simples]]
-
-
-
-#### Suppression des entités avec une surface nulle ou négligeable
-
-[[https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/suppression_surface_nulle.png|alt=suppression_surface_nulle]]
-
-
-
-#### Union des entités valides et des entités réparées
-
-[[https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/union.png|alt=union]]
-
-___
-
-
-
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image18.png">
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image25.png">
 
 
 
