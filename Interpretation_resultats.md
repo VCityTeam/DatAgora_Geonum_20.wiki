@@ -55,7 +55,7 @@ Ces zones, qui font partie du masque, ne sont pas disponibles car de nouveaux b�
 
 Ensuite, nous avons analysés les résultats de notre masque face à la situation actuelle : 
 
-<img align="center" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/chiffres.png">
+<img align="center" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/chiffres.png" widht="200">
 
 Avant l’établissement du masque, la canopée renseignée par la couche EVA indiquait qu’en 2015, 15% de la surface du 3ème arrondissement était de la surface arborée. Pour comparer aux chiffres de la commune, Lyon avait une surface arborée d’environ 16% de son territoire total ; le 3ème arrondissement n’était donc pas sous ou sur-arborée par rapport à la moyenne. Toutefois, si l’on compare ces chiffres aux autres grandes métropoles françaises, Lyon fait partie des villes en dessous de la moyenne nationale.
 
