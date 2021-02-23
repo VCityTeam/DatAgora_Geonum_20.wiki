@@ -13,6 +13,7 @@ Malheureusement, à cause de la situation sanitaire actuelle liée à la Covid-1
 
 C'est pourquoi nous avons décidé d'utiliser la visualisation 3d sur QGIS, afin d'élever les bâtiments en 3D et de montrer au niveau du sol, les espaces disponibles pour végétaliser le quartier Part-Dieu :
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/wfCm6eUKysE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![IMAGE ALT TEXT](https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/youtube.JPG)](https://youtu.be/wfCm6eUKysE "DatAgora")
+
 
 
