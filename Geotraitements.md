@@ -46,5 +46,49 @@
 <img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image18.png">
 <img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image25.png">
 
+### Canalisations
+
+**Application d’un buffer équivalent au champ “largeur” de la couche**
+
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image12.png">
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image14.png">
+
+***
+
+## 2. Union des couches : Masque négatif
+
+**Création d’un masque en regroupant les couches où il est impossible de planter des arbres**
+
+* GEO_1 = BATI + EVA_NAT_15_AUTRES
+
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image7.png">
+
+Nous avons répété ces étapes avec les couches suivantes :
+
+* GEO_2 = ROUTES_POLYGONES + GEO_1
+
+* GEO_3 = VOIES_FERREES + GEO2
+
+* GEO_4 = GEO_3 + TRAM_POLYGONES
+
+* GEO_5 = GEO_4 + SOUTERRAINS
+
+* GEO_6 = GEO_5 + ARBRES + TRAVAUX 
+
+<br/>
+
+**Regroupement des entités du masque négatif :**
+
+**Outil “Regrouper”**
+
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image31.png">
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image24.png">
+
+## 3. Masque positif
+
+**Passage du masque négatif au masque positif :**
+
+Duplication de la couche ARRONDISSEMENT pour avoir les limites précises
+Outil “Différence” avec le masque négatif
 
 
