@@ -2,28 +2,30 @@ Au début du projet, nous pensions que le résultat, à savoir l’espace dispon
 
 <img align="center" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/chiffres.png">
 
-Voici nos constats :
+***
 
-Beaucoup d’espaces disponibles sur les parkings 
+### Voici nos constats :
+
+**Beaucoup d’espaces disponibles sur les parkings **
 
 <img align="center" src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/">
 
-Beaucoup d’espaces privés (notamment jardins et cour intérieur)
+**Beaucoup d’espaces privés (notamment jardins et cour intérieur)**
 
 [photo]
 
-Beaucoup d’espaces bétonnés, ce qui nécessite des travaux conséquents pour y restaurer la terre et y implanter des arbres
+**Beaucoup d’espaces bétonnés, ce qui nécessite des travaux conséquents pour y restaurer la terre et y implanter des arbres**
 
 [photo]
 
-Beaucoup de place sur les trottoirs, mais nécessité de laisser de l’espace pour les piétons
+**Beaucoup de place sur les trottoirs, mais nécessité de laisser de l’espace pour les piétons**
 
 [photo]
 
-Certaines parties du masque ne sont en réalité pas disponibles car de nouveaux bâtis, entrepôts, ou autres constructions ont vu le jour récemment
+**Certaines parties du masque ne sont en réalité pas disponibles car de nouveaux bâtis, entrepôts, ou autres constructions ont vu le jour récemment**
 
 [photo]
 
-Possibilité de densifier les espaces déjà végétalisés à condition de respecter les préconisations de plantation d’arbres issues de la Charte de l’arbre
+**Possibilité de densifier les espaces déjà végétalisés à condition de respecter les préconisations de plantation d’arbres issues de la Charte de l’arbre**
 
 [photo]
