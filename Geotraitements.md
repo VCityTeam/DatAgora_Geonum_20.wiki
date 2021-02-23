@@ -6,17 +6,22 @@
 
 [[https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/voirie.png|alt=voirie]]
 
+**Création d’un buffer en fonction de la largeur pour obtenir une couche polygone et non linéaire**
 
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image27.png">
 
-#### Affecter une largeur aux routes
+### Couche tramway
 
-[[https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/largeur_route.png|alt=largeur_route]]
+**Application d’un buffer constant de 2m autour de chaque voie**
 
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image8.png">
 
+### Arbres d'alignement
 
-#### Création d’un buffer pour obtenir une couche polygone
+**Buffer de 3m autour des arbres**
 
-[[https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/buffer_route.png|alt=buffer_route]]
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image4.png">
+<img src="https://github.com/VCityTeam/DatAgora_Geonum_20/blob/main/Image/image16.png">
 
 
 ___
